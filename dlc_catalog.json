@@ -1,7 +1,7 @@
 {
-  "updated_at": 1795147876,
-  "total_games": 49,
-  "total_dlcs": 726,
+  "updated_at": 1795324671,
+  "total_games": 50,
+  "total_dlcs": 755,
   "games": {
     "1086940": [
       "2378500",
@@ -156,6 +156,37 @@
       "2282571",
       "2296310",
       "2305260"
+    ],
+    "203160": [
+      "208790",
+      "208791",
+      "208792",
+      "208793",
+      "208795",
+      "208796",
+      "208797",
+      "208798",
+      "208799",
+      "208800",
+      "208801",
+      "208802",
+      "208803",
+      "208804",
+      "208805",
+      "208806",
+      "208807",
+      "208808",
+      "208809",
+      "208810",
+      "208811",
+      "208812",
+      "208813",
+      "208814",
+      "208816",
+      "208817",
+      "208818",
+      "237450",
+      "203178"
     ],
     "2072450": [
       "2562820",
@@ -861,6 +892,14 @@
       "store_visible": false,
       "metadata_file": "33230/DLCs/48173.json"
     },
+    "203178": {
+      "appid": "203178",
+      "name": "AppID 203178",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203178/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": ""
+    },
     "207620": {
       "appid": "207620",
       "name": "The Walking Dead: 400 Days",
@@ -868,6 +907,222 @@
       "parent": "207610",
       "store_visible": false,
       "metadata_file": "207610/DLCs/207620.json"
+    },
+    "208790": {
+      "appid": "208790",
+      "name": "Tomb Raider: Scavenger Scout",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208790/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208790.json"
+    },
+    "208791": {
+      "appid": "208791",
+      "name": "Tomb Raider: Scavenger Executioner",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208791/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208791.json"
+    },
+    "208792": {
+      "appid": "208792",
+      "name": "Tomb Raider: Scavenger Bandit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208792/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208792.json"
+    },
+    "208793": {
+      "appid": "208793",
+      "name": "Tomb Raider: Fisherman",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208793/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208793.json"
+    },
+    "208795": {
+      "appid": "208795",
+      "name": "Tomb Raider: Hitman Gun - Silverballer",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208795/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208795.json"
+    },
+    "208796": {
+      "appid": "208796",
+      "name": "Tomb Raider: Hitman Gun - Agency SPS 12",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208796/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208796.json"
+    },
+    "208797": {
+      "appid": "208797",
+      "name": "Tomb Raider: Hitman Gun - HX AP-15",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208797/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208797.json"
+    },
+    "208798": {
+      "appid": "208798",
+      "name": "AppID 208798",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208798/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": ""
+    },
+    "208799": {
+      "appid": "208799",
+      "name": "AppID 208799",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208799/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": ""
+    },
+    "208800": {
+      "appid": "208800",
+      "name": "AppID 208800",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208800/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": ""
+    },
+    "208801": {
+      "appid": "208801",
+      "name": "Tomb Raider: Animal Instinct",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208801/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208801.json"
+    },
+    "208802": {
+      "appid": "208802",
+      "name": "Tomb Raider: Agility",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208802/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208802.json"
+    },
+    "208803": {
+      "appid": "208803",
+      "name": "Tomb Raider: Headshot Reticle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208803/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208803.json"
+    },
+    "208804": {
+      "appid": "208804",
+      "name": "Tomb Raider: Pistol Burst",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208804/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208804.json"
+    },
+    "208805": {
+      "appid": "208805",
+      "name": "Tomb Raider: Pistol Silencer",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208805/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208805.json"
+    },
+    "208806": {
+      "appid": "208806",
+      "name": "Tomb Raider: Hunter Skin",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208806/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208806.json"
+    },
+    "208807": {
+      "appid": "208807",
+      "name": "Tomb Raider: Aviatrix Skin",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208807/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208807.json"
+    },
+    "208808": {
+      "appid": "208808",
+      "name": "Tomb Raider: Guerilla Skin",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208808/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208808.json"
+    },
+    "208809": {
+      "appid": "208809",
+      "name": "Tomb Raider: Mountaineer Skin",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208809/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208809.json"
+    },
+    "208810": {
+      "appid": "208810",
+      "name": "Tomb Raider: MP Map - Shanty Town",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208810/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208810.json"
+    },
+    "208811": {
+      "appid": "208811",
+      "name": "Tomb Raider: Caves and Cliffs Multiplayer Map Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208811/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208811.json"
+    },
+    "208812": {
+      "appid": "208812",
+      "name": "Tomb Raider: Tomb of the Lost Adventurer",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208812/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208812.json"
+    },
+    "208813": {
+      "appid": "208813",
+      "name": "Tomb Raider: Shipwrecked Multiplayer Map Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208813/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208813.json"
+    },
+    "208814": {
+      "appid": "208814",
+      "name": "Tomb Raider: 1939 Multiplayer Map Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208814/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208814.json"
+    },
+    "208816": {
+      "appid": "208816",
+      "name": "Survival Edition Bonus Content",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208816/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208816.json"
+    },
+    "208817": {
+      "appid": "208817",
+      "name": "Tomb Raider: Demolition",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208817/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208817.json"
+    },
+    "208818": {
+      "appid": "208818",
+      "name": "Tomb Raider: Sure-Shot",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208818/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/208818.json"
     },
     "228580": {
       "appid": "228580",
@@ -956,6 +1211,14 @@
       "parent": "221040",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "237450": {
+      "appid": "237450",
+      "name": "Tomb Raider: Japanese Language Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/237450/header.jpg",
+      "parent": "203160",
+      "store_visible": false,
+      "metadata_file": "203160/DLCs/237450.json"
     },
     "272260": {
       "appid": "272260",

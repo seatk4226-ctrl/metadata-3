@@ -1,0 +1,142 @@
+{
+  "_change_number": 32676011,
+  "_missing_token": false,
+  "_sha": "0fad6dd685dda65f05de1de14acdc18dc75af9d6",
+  "_size": 2665,
+  "appid": "208797",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Crystal Dynamics",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Eidos-Montréal",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Feral Interactive (Mac)",
+        "type": "developer"
+      },
+      "3": {
+        "name": "Feral Interactive (Linux)",
+        "type": "developer"
+      },
+      "4": {
+        "name": "Square Enix",
+        "type": "publisher"
+      },
+      "5": {
+        "name": "Feral Interactive (Mac)",
+        "type": "publisher"
+      },
+      "6": {
+        "name": "Feral Interactive (Linux)",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_28": "1",
+      "category_62": "1"
+    },
+    "controller_support": "full",
+    "gameid": "208797",
+    "genres": {
+      "0": "1",
+      "1": "25"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "metacritic_name": "DLC: Hitman Gun 3 - HX AP-15",
+    "name": "Tomb Raider: Hitman Gun - HX AP-15",
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows,linux",
+    "parent": "203160",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "80",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "store_asset_mtime": "1367355879",
+    "store_screenshot": "ss_7fd03b4e2163bc387019a022be5d650f7d089ed3.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "21"
+    },
+    "supported_languages": {
+      "arabic": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "brazilian": {
+        "supported": "1"
+      },
+      "czech": {
+        "supported": "1"
+      },
+      "dutch": {
+        "supported": "1"
+      },
+      "english": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "french": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "german": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "italian": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "koreana": {
+        "supported": "1"
+      },
+      "polish": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "russian": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "spanish": {
+        "full_audio": "1",
+        "supported": "1"
+      },
+      "tchinese": {
+        "supported": "1"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "checkpkgstate": "1",
+    "developer": "Crystal Dynamics",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "203160",
+    "gamedir": "ValveTestApp208797",
+    "homepage": "http://www.tombraider.com",
+    "icon": "",
+    "mustownapptopurchase": "203160",
+    "noservers": "0",
+    "primarycache": "7",
+    "publisher": "Square Enix",
+    "sourcegame": "1",
+    "state": "eStateComingSoonNoPreload",
+    "validoslist": "windows,macos",
+    "visibleonlywhensubscribed": "1"
+  }
+}
