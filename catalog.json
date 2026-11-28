@@ -983,6 +983,97 @@
     "added_ts": 1793984770
   },
   {
+    "id": "game-1546970",
+    "appid": 1546970,
+    "name": "Grand Theft Auto III - The Definitive Edition",
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "installdir": "GTA III - The Definitive Edition",
+    "launch_exes": [
+      "PlayGTA3.exe"
+    ],
+    "launch_exe": "PlayGTA3.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "16390603",
+    "has_metadata": true,
+    "depot_base": 1546971,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1546970/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1546970/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "16390603",
+        "branch": "public Title Update Notes 1.112",
+        "label": "public Title Update Notes 1.112 - Build 16390603 (11/13/2024)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228990",
+          "1546971",
+          "1899671"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "10416087",
+        "branch": "public",
+        "label": "Public - Build 10416087 (01/27/2023)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228988",
+          "228990",
+          "1546971",
+          "1899671"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1795885246
+  },
+  {
     "id": "game-1546990",
     "appid": 1546990,
     "name": "Grand Theft Auto: Vice City - The Definitive Edition",
