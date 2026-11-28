@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795324671,
+  "updated_at": 1795325308,
   "total_games": 50,
   "total_dlcs": 755,
   "games": {
@@ -894,11 +894,12 @@
     },
     "203178": {
       "appid": "203178",
-      "name": "AppID 203178",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203178/header.jpg",
+      "name": "Tomb Raider Optional Movies",
+      "image": "",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "203160/DLCs/203178.json",
+      "metadata_status": "parent_appinfo"
     },
     "207620": {
       "appid": "207620",
@@ -914,7 +915,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208790/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208790.json"
+      "metadata_file": "203160/DLCs/208790.json",
+      "metadata_status": "appinfo"
     },
     "208791": {
       "appid": "208791",
@@ -922,7 +924,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208791/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208791.json"
+      "metadata_file": "203160/DLCs/208791.json",
+      "metadata_status": "appinfo"
     },
     "208792": {
       "appid": "208792",
@@ -930,7 +933,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208792/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208792.json"
+      "metadata_file": "203160/DLCs/208792.json",
+      "metadata_status": "appinfo"
     },
     "208793": {
       "appid": "208793",
@@ -938,7 +942,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208793/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208793.json"
+      "metadata_file": "203160/DLCs/208793.json",
+      "metadata_status": "appinfo"
     },
     "208795": {
       "appid": "208795",
@@ -946,7 +951,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208795/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208795.json"
+      "metadata_file": "203160/DLCs/208795.json",
+      "metadata_status": "appinfo"
     },
     "208796": {
       "appid": "208796",
@@ -954,7 +960,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208796/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208796.json"
+      "metadata_file": "203160/DLCs/208796.json",
+      "metadata_status": "appinfo"
     },
     "208797": {
       "appid": "208797",
@@ -962,31 +969,35 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208797/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208797.json"
+      "metadata_file": "203160/DLCs/208797.json",
+      "metadata_status": "appinfo"
     },
     "208798": {
       "appid": "208798",
-      "name": "AppID 208798",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208798/header.jpg",
+      "name": "Tomb Raider: JAGD P22G",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208798/header.jpg?t=1589490714",
       "parent": "203160",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "203160/DLCs/208798.json",
+      "metadata_status": "steam_store"
     },
     "208799": {
       "appid": "208799",
-      "name": "AppID 208799",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208799/header.jpg",
+      "name": "Tomb Raider: M590 12ga",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208799/header.jpg?t=1589490639",
       "parent": "203160",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "203160/DLCs/208799.json",
+      "metadata_status": "steam_store"
     },
     "208800": {
       "appid": "208800",
-      "name": "AppID 208800",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208800/header.jpg",
+      "name": "Tomb Raider: STG 58 Elite",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208800/header.jpg?t=1589490822",
       "parent": "203160",
-      "store_visible": false,
-      "metadata_file": ""
+      "store_visible": true,
+      "metadata_file": "203160/DLCs/208800.json",
+      "metadata_status": "steam_store"
     },
     "208801": {
       "appid": "208801",
@@ -994,7 +1005,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208801/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208801.json"
+      "metadata_file": "203160/DLCs/208801.json",
+      "metadata_status": "appinfo"
     },
     "208802": {
       "appid": "208802",
@@ -1002,7 +1014,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208802/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208802.json"
+      "metadata_file": "203160/DLCs/208802.json",
+      "metadata_status": "appinfo"
     },
     "208803": {
       "appid": "208803",
@@ -1010,7 +1023,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208803/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208803.json"
+      "metadata_file": "203160/DLCs/208803.json",
+      "metadata_status": "appinfo"
     },
     "208804": {
       "appid": "208804",
@@ -1018,7 +1032,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208804/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208804.json"
+      "metadata_file": "203160/DLCs/208804.json",
+      "metadata_status": "appinfo"
     },
     "208805": {
       "appid": "208805",
@@ -1026,7 +1041,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208805/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208805.json"
+      "metadata_file": "203160/DLCs/208805.json",
+      "metadata_status": "appinfo"
     },
     "208806": {
       "appid": "208806",
@@ -1034,7 +1050,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208806/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208806.json"
+      "metadata_file": "203160/DLCs/208806.json",
+      "metadata_status": "appinfo"
     },
     "208807": {
       "appid": "208807",
@@ -1042,7 +1059,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208807/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208807.json"
+      "metadata_file": "203160/DLCs/208807.json",
+      "metadata_status": "appinfo"
     },
     "208808": {
       "appid": "208808",
@@ -1050,7 +1068,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208808/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208808.json"
+      "metadata_file": "203160/DLCs/208808.json",
+      "metadata_status": "appinfo"
     },
     "208809": {
       "appid": "208809",
@@ -1058,7 +1077,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208809/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208809.json"
+      "metadata_file": "203160/DLCs/208809.json",
+      "metadata_status": "appinfo"
     },
     "208810": {
       "appid": "208810",
@@ -1066,7 +1086,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208810/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208810.json"
+      "metadata_file": "203160/DLCs/208810.json",
+      "metadata_status": "appinfo"
     },
     "208811": {
       "appid": "208811",
@@ -1074,7 +1095,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208811/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208811.json"
+      "metadata_file": "203160/DLCs/208811.json",
+      "metadata_status": "appinfo"
     },
     "208812": {
       "appid": "208812",
@@ -1082,7 +1104,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208812/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208812.json"
+      "metadata_file": "203160/DLCs/208812.json",
+      "metadata_status": "appinfo"
     },
     "208813": {
       "appid": "208813",
@@ -1090,7 +1113,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208813/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208813.json"
+      "metadata_file": "203160/DLCs/208813.json",
+      "metadata_status": "appinfo"
     },
     "208814": {
       "appid": "208814",
@@ -1098,15 +1122,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208814/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208814.json"
+      "metadata_file": "203160/DLCs/208814.json",
+      "metadata_status": "appinfo"
     },
     "208816": {
       "appid": "208816",
       "name": "Survival Edition Bonus Content",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208816/header.jpg",
+      "image": "",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208816.json"
+      "metadata_file": "203160/DLCs/208816.json",
+      "metadata_status": "appinfo"
     },
     "208817": {
       "appid": "208817",
@@ -1114,7 +1140,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208817/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208817.json"
+      "metadata_file": "203160/DLCs/208817.json",
+      "metadata_status": "appinfo"
     },
     "208818": {
       "appid": "208818",
@@ -1122,7 +1149,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208818/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/208818.json"
+      "metadata_file": "203160/DLCs/208818.json",
+      "metadata_status": "appinfo"
     },
     "228580": {
       "appid": "228580",
@@ -1218,7 +1246,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/237450/header.jpg",
       "parent": "203160",
       "store_visible": false,
-      "metadata_file": "203160/DLCs/237450.json"
+      "metadata_file": "203160/DLCs/237450.json",
+      "metadata_status": "appinfo"
     },
     "272260": {
       "appid": "272260",
@@ -6899,6 +6928,16 @@
       "parent": "251570",
       "store_visible": false,
       "metadata_file": "251570/DLCs/5404020.json"
+    }
+  },
+  "coverage": {
+    "203160": {
+      "discovered": 29,
+      "stored": 29,
+      "full_appinfo": 25,
+      "steam_store": 3,
+      "parent_appinfo": 1,
+      "missing_files": []
     }
   }
 }
