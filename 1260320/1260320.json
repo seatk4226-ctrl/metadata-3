@@ -2,8 +2,26 @@
   "_lastChecked": 1789816878,
   "_history": [
     {
-      "buildId": "25931654",
+      "buildId": "26888090",
       "branch": "public",
+      "timeUpdated": 1795508379,
+      "firstSeen": 1795957565,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "1260321": {
+          "gid": "3332349878510506454",
+          "size": 12499742417,
+          "download": 11981669104
+        }
+      }
+    },
+    {
+      "buildId": "25931654",
+      "branch": "public Ver 1.17 Updates (2026/10/15, Patch 1.17.2.0)",
       "timeUpdated": 1791975538,
       "firstSeen": 1792437655,
       "manifests": {

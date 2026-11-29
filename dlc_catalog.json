@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795325308,
+  "updated_at": 1795957631,
   "total_games": 50,
   "total_dlcs": 755,
   "games": {
@@ -5183,7 +5183,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2342040/header.jpg",
       "parent": "1260320",
       "store_visible": false,
-      "metadata_file": "1260320/DLCs/2342040.json"
+      "metadata_file": "1260320/DLCs/2342040.json",
+      "metadata_status": "appinfo"
     },
     "2361200": {
       "appid": "2361200",
@@ -5604,10 +5605,11 @@
     "2545150": {
       "appid": "2545150",
       "name": "Party Animals - Preorder Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2545150/header.jpg",
+      "image": "",
       "parent": "1260320",
       "store_visible": false,
-      "metadata_file": "1260320/DLCs/2545150.json"
+      "metadata_file": "1260320/DLCs/2545150.json",
+      "metadata_status": "appinfo"
     },
     "2555190": {
       "appid": "2555190",
@@ -6937,6 +6939,14 @@
       "full_appinfo": 25,
       "steam_store": 3,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "1260320": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }

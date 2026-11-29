@@ -584,7 +584,7 @@
     ],
     "launch_exe": "PartyAnimals.exe",
     "launch_exe_after_fix": "",
-    "build_id": "25931654",
+    "build_id": "26888090",
     "has_metadata": true,
     "depot_base": 1260321,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900.jpg",
@@ -594,11 +594,32 @@
     ],
     "versions": [
       {
-        "id": "25931654",
+        "id": "26888090",
         "branch": "public",
-        "label": "Public - Build 25931654 (10/14/2026)",
+        "label": "Public - Build 26888090 (11/24/2026)",
         "is_ready": true,
         "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "1260321"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "25931654",
+        "branch": "public Ver 1.17 Updates (2026/10/15, Patch 1.17.2.0)",
+        "label": "public Ver 1.17 Updates (2026/10/15, Patch 1.17.2.0) - Build 25931654 (10/14/2026)",
+        "is_ready": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "1260321"
