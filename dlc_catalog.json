@@ -1,7 +1,7 @@
 {
-  "updated_at": 1795957631,
-  "total_games": 50,
-  "total_dlcs": 755,
+  "updated_at": 1796032307,
+  "total_games": 51,
+  "total_dlcs": 756,
   "games": {
     "1086940": [
       "2378500",
@@ -547,6 +547,9 @@
       "453360",
       "453361",
       "456310"
+    ],
+    "3717330": [
+      "4145090"
     ],
     "40990": [
       "746460"
@@ -6579,6 +6582,15 @@
       "store_visible": false,
       "metadata_file": "1272080/DLCs/4129170.json"
     },
+    "4145090": {
+      "appid": "4145090",
+      "name": "AppID 4145090",
+      "image": "",
+      "parent": "3717330",
+      "store_visible": false,
+      "metadata_file": "3717330/DLCs/4145090.json",
+      "metadata_status": "parent_appinfo"
+    },
     "4206290": {
       "appid": "4206290",
       "name": "The Classic Survivor Armor Set",
@@ -6947,6 +6959,14 @@
       "full_appinfo": 2,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3717330": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 0,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
