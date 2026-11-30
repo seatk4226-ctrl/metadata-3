@@ -2,6 +2,42 @@
   "_lastChecked": 1793933825,
   "_history": [
     {
+      "buildId": "26953584",
+      "branch": "public Phasmophobia v0.20.0.0 - Compatibility Fix",
+      "timeUpdated": 1795712818,
+      "firstSeen": 1796039375,
+      "manifests": {
+        "228988": {
+          "gid": "6645201662696499616",
+          "size": 29212173,
+          "download": 22411856
+        },
+        "739631": {
+          "gid": "2708481286080433354",
+          "size": 41195911845,
+          "download": 16192204032
+        }
+      }
+    },
+    {
+      "buildId": "26893244",
+      "branch": "public 🔥Phasmophobia v0.20.0.0 - Resonance Patch Notes",
+      "timeUpdated": 1795524304,
+      "firstSeen": 1796039375,
+      "manifests": {
+        "228988": {
+          "gid": "6645201662696499616",
+          "size": 29212173,
+          "download": 22411856
+        },
+        "739631": {
+          "gid": "1282921592498117532",
+          "size": 41195168577,
+          "download": 16191984768
+        }
+      }
+    },
+    {
       "buildId": "25811160",
       "branch": "public",
       "timeUpdated": 1791483526,
