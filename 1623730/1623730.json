@@ -1,11 +1,11 @@
 {
-  "_lastChecked": 1789817261,
+  "_lastChecked": 1796392810,
   "_history": [
     {
       "buildId": "25246127",
-      "branch": "public",
-      "timeUpdated": 1789441282,
-      "firstSeen": 1789441748,
+      "branch": "public v1.0.5: Bug fixes",
+      "timeUpdated": 1789103125,
+      "firstSeen": 1796392933,
       "manifests": {
         "228989": {
           "gid": "5753583882400741046",
@@ -33,38 +33,12 @@
           "download": 1691155504
         }
       }
-    },
-    {
-      "buildId": "25094871",
-      "branch": "public",
-      "timeUpdated": 1788750065,
-      "firstSeen": 1788754565,
-      "manifests": {
-        "1623731": {
-          "gid": "868868087024202254",
-          "size": 44299919435,
-          "download": 35943136912
-        }
-      }
-    },
-    {
-      "buildId": "24575825",
-      "branch": "public",
-      "timeUpdated": 1786503638,
-      "firstSeen": 1788620974,
-      "manifests": {
-        "1623731": {
-          "gid": "6718571732896359142",
-          "size": 41177764991,
-          "download": 32963687600
-        }
-      }
     }
   ],
-  "_change_number": 39008876,
+  "_change_number": 41830263,
   "_missing_token": false,
-  "_sha": "5580c9f4815f83052a643bccf86a7b9a4154be61",
-  "_size": 10616,
+  "_sha": "c31ec5512dfb4f7f91f58c7edb7d7d6af25610fa",
+  "_size": 11599,
   "appid": "1623730",
   "common": {
     "associations": {
@@ -122,9 +96,9 @@
       "3": "3"
     },
     "header_image": {
-      "english": "6912f19c43a95ff5fe514eedd35e68bf12335459/header.jpg",
-      "schinese": "1b0709ec8de093a97a0bf43e799933eae4faef35/header_schinese.jpg",
-      "tchinese": "bd42a8e528806c8eb3b0fd672156bf7f021eba94/header_tchinese.jpg"
+      "english": "3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg",
+      "schinese": "e12f9c86ffb8076f351417579296c3b94c3ee901/header_schinese.jpg",
+      "tchinese": "485d79e6c9100c48048efa68a083787ef47c1120/header_tchinese.jpg"
     },
     "icon": "f5523077a8f4c923c2e8d8c17794b3319035fa73",
     "languages": {
@@ -221,7 +195,8 @@
       "japanese": "Palworld / パルワールド",
       "koreana": "Palworld / 팰월드",
       "schinese": "Palworld / 幻兽帕鲁",
-      "tchinese": "Palworld / 幻獸帕魯"
+      "tchinese": "Palworld / 幻獸帕魯",
+      "thai": "Palworld / พาลเวิลด์"
     },
     "osarch": "64",
     "osextended": "",
@@ -231,9 +206,9 @@
     "review_percentage": "94",
     "review_score": "8",
     "small_capsule": {
-      "english": "0703d5a0658c7aedaa3be4391d6f5cccc1bb6d7a/capsule_231x87.jpg",
-      "schinese": "c496ac7460dbe337bec923d54de7f83bfe320249/capsule_231x87_schinese.jpg",
-      "tchinese": "78adce5a2b52f6c58dfae1e85c666fd36e533dab/capsule_231x87_tchinese.jpg"
+      "english": "32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg",
+      "schinese": "1339562e82bd878ce24b2f51820662e79fcfe93d/capsule_231x87_schinese.jpg",
+      "tchinese": "e63cc680ff79151042931294852ed56660f5857b/capsule_231x87_tchinese.jpg"
     },
     "steam_deck_compatibility": {
       "category": "3",
@@ -304,17 +279,47 @@
         }
       }
     },
+    "steam_frame_compatibility": {
+      "category": "1",
+      "configuration": {
+        "fdm_debug": "",
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "0",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "rpo_debug": "",
+        "small_text": "0",
+        "supported_input": "other",
+        "tso_enable": "0"
+      },
+      "test_timestamp": "1791913354",
+      "tested_build_id": "25246127",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamFrame_TestResult_UnsupportedGraphicsPerformance"
+        }
+      }
+    },
     "steam_release_date": "1783652758",
-    "store_asset_mtime": "1784714335",
+    "store_asset_mtime": "1796374649",
     "store_tags": {
       "0": "1695",
       "1": "1662",
       "10": "7332",
       "11": "3810",
-      "12": "1643",
-      "13": "255534",
-      "14": "3814",
-      "15": "122",
+      "12": "255534",
+      "13": "1643",
+      "14": "122",
+      "15": "3814",
       "16": "19",
       "17": "4085",
       "18": "3834",
@@ -445,6 +450,11 @@
           "gid": "3164835476547629219",
           "size": "39904860007"
         }
+      }
+    },
+    "1623732": {
+      "config": {
+        "oslist": "macos"
       }
     },
     "228989": {

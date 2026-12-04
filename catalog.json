@@ -1208,8 +1208,8 @@
     "versions": [
       {
         "id": "25246127",
-        "branch": "public",
-        "label": "Public - Build 25246127 (09/15/2026)",
+        "branch": "public v1.0.5: Bug fixes",
+        "label": "public v1.0.5: Bug fixes - Build 25246127 (09/11/2026)",
         "is_ready": true,
         "is_recommended": true,
         "manifest_depots": [
@@ -1218,46 +1218,6 @@
           "1623731",
           "2771111",
           "2771112"
-        ],
-        "languages": [
-          {
-            "id": 0,
-            "key": "lang:default",
-            "lang": "default",
-            "label": "Default",
-            "source": "base",
-            "is_default": true
-          }
-        ]
-      },
-      {
-        "id": "25094871",
-        "branch": "public",
-        "label": "Public - Build 25094871 (09/07/2026) · Sắp có mặt (Update soon)",
-        "is_ready": false,
-        "is_recommended": false,
-        "manifest_depots": [
-          "1623731"
-        ],
-        "languages": [
-          {
-            "id": 0,
-            "key": "lang:default",
-            "lang": "default",
-            "label": "Default",
-            "source": "base",
-            "is_default": true
-          }
-        ]
-      },
-      {
-        "id": "24575825",
-        "branch": "public",
-        "label": "Public - Build 24575825 (08/12/2026) · Sắp có mặt (Update soon)",
-        "is_ready": false,
-        "is_recommended": false,
-        "manifest_depots": [
-          "1623731"
         ],
         "languages": [
           {
