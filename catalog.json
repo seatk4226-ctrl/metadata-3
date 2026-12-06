@@ -8942,6 +8942,33 @@
             "is_default": true
           }
         ]
+      },
+      {
+        "id": "23654019",
+        "branch": "public June Hotfix 1.2.1",
+        "label": "public June Hotfix 1.2.1 - Build 23654019 (06/10/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228986",
+          "228989",
+          "228990",
+          "440901",
+          "440902",
+          "440903",
+          "577840",
+          "1206200"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
       }
     ],
     "languages": [
