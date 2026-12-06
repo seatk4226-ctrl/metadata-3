@@ -8895,6 +8895,79 @@
     "added_ts": 1793557691
   },
   {
+    "id": "game-440900",
+    "appid": 440900,
+    "name": "Conan Exiles Enhanced",
+    "developer": "Funcom",
+    "publisher": "Funcom",
+    "installdir": "Conan Exiles",
+    "launch_exes": [
+      "Launcher\\FuncomLauncher.exe",
+      "FuncomLauncher.exe"
+    ],
+    "launch_exe": "Launcher\\FuncomLauncher.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27040835",
+    "has_metadata": true,
+    "depot_base": 440901,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/440900/7b2e5b564d767892759df72555a943332ef69071/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/440900/241b606d76566578b98a598d12902e9c3196a0dc/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27040835",
+        "branch": "public New in the Bazaar: The City of Sorcerers",
+        "label": "public New in the Bazaar: The City of Sorcerers - Build 27040835 (12/01/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228986",
+          "228989",
+          "228990",
+          "440901",
+          "440902",
+          "440903",
+          "577840",
+          "1206200"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796575407
+  },
+  {
     "id": "game-447040",
     "appid": 447040,
     "name": "Watch_Dogs 2",

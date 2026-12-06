@@ -1,0 +1,24 @@
+{
+  "_change_number": 32377221,
+  "_missing_token": true,
+  "_sha": "217f4e15e16ee6925f34b3ca138df69b7b955348",
+  "_size": 338,
+  "appid": "788220",
+  "common": {
+    "associations": {},
+    "gameid": "788220",
+    "name": "Conan's Atlantean Sword",
+    "parent": "440900",
+    "releasestate": "released",
+    "section_type": "ownersonly",
+    "store_tags": {
+      "0": "9",
+      "1": "19",
+      "2": "21",
+      "3": "122",
+      "4": "128"
+    },
+    "type": "DLC"
+  },
+  "public_only": "1"
+}

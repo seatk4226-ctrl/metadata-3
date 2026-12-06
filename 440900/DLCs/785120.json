@@ -1,0 +1,24 @@
+{
+  "_change_number": 32377216,
+  "_missing_token": true,
+  "_sha": "d48de6405fa587b40eb852570fc5c8c861d12820",
+  "_size": 334,
+  "appid": "785120",
+  "common": {
+    "associations": {},
+    "gameid": "785120",
+    "name": "Conan's Royal Armor",
+    "parent": "440900",
+    "releasestate": "released",
+    "section_type": "ownersonly",
+    "store_tags": {
+      "0": "9",
+      "1": "19",
+      "2": "21",
+      "3": "122",
+      "4": "128"
+    },
+    "type": "DLC"
+  },
+  "public_only": "1"
+}

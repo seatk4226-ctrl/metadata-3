@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796032307,
-  "total_games": 51,
-  "total_dlcs": 756,
+  "updated_at": 1796575414,
+  "total_games": 52,
+  "total_dlcs": 774,
   "games": {
     "1086940": [
       "2378500",
@@ -553,6 +553,26 @@
     ],
     "40990": [
       "746460"
+    ],
+    "440900": [
+      "577840",
+      "760730",
+      "785120",
+      "788220",
+      "887120",
+      "919390",
+      "972370",
+      "1040930",
+      "1066190",
+      "1066250",
+      "1076150",
+      "1134010",
+      "1147100",
+      "1173900",
+      "1206200",
+      "1265640",
+      "1410760",
+      "1668110"
     ],
     "447040": [
       "525000",
@@ -2732,6 +2752,15 @@
       "store_visible": false,
       "metadata_file": "460930/DLCs/573832.json"
     },
+    "577840": {
+      "appid": "577840",
+      "name": "Conan Exiles Enhanced - Barbarian Edition",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/577840/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/577840.json",
+      "metadata_status": "appinfo"
+    },
     "581400": {
       "appid": "581400",
       "name": "Watch_Dogs 2 - Fully Decked Out Bundle",
@@ -3460,6 +3489,15 @@
       "store_visible": false,
       "metadata_file": "582010/DLCs/759455.json"
     },
+    "760730": {
+      "appid": "760730",
+      "name": "Conan Exiles Enhanced - The Imperial East Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/760730/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/760730.json",
+      "metadata_status": "appinfo"
+    },
     "761590": {
       "appid": "761590",
       "name": "Monster Hunter: World - Gesture: Air Splits",
@@ -3820,6 +3858,24 @@
       "store_visible": false,
       "metadata_file": "678960/DLCs/774011.json"
     },
+    "785120": {
+      "appid": "785120",
+      "name": "Conan's Royal Armor",
+      "image": "",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/785120.json",
+      "metadata_status": "appinfo"
+    },
+    "788220": {
+      "appid": "788220",
+      "name": "Conan's Atlantean Sword",
+      "image": "",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/788220.json",
+      "metadata_status": "appinfo"
+    },
     "832700": {
       "appid": "832700",
       "name": "Tom Clancy's Ghost Recon Wildlands - Y2",
@@ -3940,6 +3996,15 @@
       "store_visible": false,
       "metadata_file": "678960/DLCs/879380.json"
     },
+    "887120": {
+      "appid": "887120",
+      "name": "Conan Exiles Enhanced - Jewel of the West Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/887120/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/887120.json",
+      "metadata_status": "appinfo"
+    },
     "891730": {
       "appid": "891730",
       "name": "Monster Hunter: World - Deluxe Kit",
@@ -4003,6 +4068,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": "916440/DLCs/916452.json"
+    },
+    "919390": {
+      "appid": "919390",
+      "name": "Conan Exiles Enhanced - The Savage Frontier Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/919390/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/919390.json",
+      "metadata_status": "appinfo"
     },
     "931190": {
       "appid": "931190",
@@ -4148,6 +4222,15 @@
       "store_visible": false,
       "metadata_file": "945360/DLCs/971999.json"
     },
+    "972370": {
+      "appid": "972370",
+      "name": "Conan Exiles Enhanced - Seekers of the Dawn Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972370/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/972370.json",
+      "metadata_status": "appinfo"
+    },
     "974300": {
       "appid": "974300",
       "name": "Monster Hunter: World - Gesture: Hip Hop Dance",
@@ -4204,6 +4287,33 @@
       "store_visible": false,
       "metadata_file": "582010/DLCs/996741.json"
     },
+    "1040930": {
+      "appid": "1040930",
+      "name": "Conan Exiles Enhanced - Treasures of Turan Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1040930/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1040930.json",
+      "metadata_status": "appinfo"
+    },
+    "1066190": {
+      "appid": "1066190",
+      "name": "Conan Exiles Enhanced - Year 2 Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1066190/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1066190.json",
+      "metadata_status": "appinfo"
+    },
+    "1066250": {
+      "appid": "1066250",
+      "name": "Conan Exiles Enhanced - Complete Edition",
+      "image": "",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1066250.json",
+      "metadata_status": "appinfo"
+    },
     "1066850": {
       "appid": "1066850",
       "name": "Anno 1800 - Season Pass",
@@ -4235,6 +4345,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": "916440/DLCs/1066853.json"
+    },
+    "1076150": {
+      "appid": "1076150",
+      "name": "Conan Exiles Enhanced - The Riddle of Steel",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1076150/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1076150.json",
+      "metadata_status": "appinfo"
     },
     "1100740": {
       "appid": "1100740",
@@ -4332,6 +4451,33 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "1134010": {
+      "appid": "1134010",
+      "name": "Conan Exiles Enhanced - Blood and Sand Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1134010/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1134010.json",
+      "metadata_status": "appinfo"
+    },
+    "1147100": {
+      "appid": "1147100",
+      "name": "Conan Exiles Enhanced - Debaucheries of Derketo Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1147100/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1147100.json",
+      "metadata_status": "appinfo"
+    },
+    "1173900": {
+      "appid": "1173900",
+      "name": "Conan Exiles Enhanced - Riders of Hyboria Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173900/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1173900.json",
+      "metadata_status": "appinfo"
+    },
     "1196141": {
       "appid": "1196141",
       "name": "CODE VEIN - Venous Claws",
@@ -4339,6 +4485,15 @@
       "parent": "678960",
       "store_visible": false,
       "metadata_file": "678960/DLCs/1196141.json"
+    },
+    "1206200": {
+      "appid": "1206200",
+      "name": "Conan Exiles Enhanced: Isle of Siptah",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1206200/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1206200.json",
+      "metadata_status": "appinfo"
     },
     "1210040": {
       "appid": "1210040",
@@ -4428,6 +4583,15 @@
       "store_visible": false,
       "metadata_file": "1235140/DLCs/1261270.json"
     },
+    "1265640": {
+      "appid": "1265640",
+      "name": "Conan Exiles Enhanced - Architects of Argos Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265640/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1265640.json",
+      "metadata_status": "appinfo"
+    },
     "1289190": {
       "appid": "1289190",
       "name": "Yakuza: Like a Dragon Management Mode Set",
@@ -4499,6 +4663,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1410760": {
+      "appid": "1410760",
+      "name": "Conan Exiles Enhanced - Exclusive Early Access War-torn Rhino",
+      "image": "",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1410760.json",
+      "metadata_status": "appinfo"
     },
     "1442810": {
       "appid": "1442810",
@@ -4667,6 +4840,15 @@
       "parent": "1643320",
       "store_visible": false,
       "metadata_file": "1643320/DLCs/1661623.json"
+    },
+    "1668110": {
+      "appid": "1668110",
+      "name": "Conan Exiles Enhanced - People of the Dragon Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1668110/header.jpg",
+      "parent": "440900",
+      "store_visible": false,
+      "metadata_file": "440900/DLCs/1668110.json",
+      "metadata_status": "appinfo"
     },
     "1704680": {
       "appid": "1704680",
@@ -6967,6 +7149,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "440900": {
+      "discovered": 18,
+      "stored": 18,
+      "full_appinfo": 18,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
