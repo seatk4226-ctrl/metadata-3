@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796575414,
-  "total_games": 52,
-  "total_dlcs": 774,
+  "updated_at": 1796579890,
+  "total_games": 53,
+  "total_dlcs": 776,
   "games": {
     "1086940": [
       "2378500",
@@ -682,6 +682,10 @@
       "514683",
       "514684",
       "514685"
+    ],
+    "489830": [
+      "598120",
+      "1746860"
     ],
     "582010": [
       "601100",
@@ -2897,6 +2901,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "598120": {
+      "appid": "598120",
+      "name": "The Elder Scrolls V: Skyrim Special Edition - Creations",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/598120/header.jpg",
+      "parent": "489830",
+      "store_visible": false,
+      "metadata_file": "489830/DLCs/598120.json",
+      "metadata_status": "appinfo"
+    },
     "601100": {
       "appid": "601100",
       "name": "AppID 601100",
@@ -4881,6 +4894,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1746860": {
+      "appid": "1746860",
+      "name": "The Elder Scrolls V: Skyrim Anniversary Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1746860/header.jpg",
+      "parent": "489830",
+      "store_visible": false,
+      "metadata_file": "489830/DLCs/1746860.json",
+      "metadata_status": "appinfo"
     },
     "1803740": {
       "appid": "1803740",
@@ -7155,6 +7177,14 @@
       "discovered": 18,
       "stored": 18,
       "full_appinfo": 18,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "489830": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 2,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
