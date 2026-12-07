@@ -4708,6 +4708,71 @@
     "added_ts": 1792596723
   },
   {
+    "id": "game-2506160",
+    "appid": 2506160,
+    "name": "Fears to Fathom - Ironbark Lookout",
+    "developer": "Rayll Studios",
+    "publisher": "Rayll Studios",
+    "installdir": "Fears to Fathom - Ironbark Lookout",
+    "launch_exes": [
+      "Fears to Fathom - Ironbark Lookout.exe"
+    ],
+    "launch_exe": "Fears to Fathom - Ironbark Lookout.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "12575327",
+    "has_metadata": true,
+    "depot_base": 2506161,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2506160/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2506160/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "12575327",
+        "branch": "public",
+        "label": "Public - Build 12575327 (10/31/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "2506161"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796618992
+  },
+  {
     "id": "game-251570",
     "appid": 251570,
     "name": "7 Days to Die",
