@@ -497,6 +497,81 @@
     "added_ts": 1794243252
   },
   {
+    "id": "game-1113560",
+    "appid": 1113560,
+    "name": "NieR Replicant ver.1.22474487139...",
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "installdir": "NieR Replicant ver.1.22474487139",
+    "launch_exes": [
+      "NieR Replicant ver.1.22474487139.exe"
+    ],
+    "launch_exe": "NieR Replicant ver.1.22474487139.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "7396468",
+    "has_metadata": true,
+    "depot_base": 1113561,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1113560/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1113560/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "7396468",
+        "branch": "public",
+        "label": "Public - Build 7396468 (02/17/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "1113561",
+          "1408390",
+          "1565100",
+          "3514151",
+          "3514161",
+          "3514181",
+          "3514191",
+          "3514251",
+          "3514261",
+          "3514291",
+          "3516771"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796639845
+  },
+  {
     "id": "game-1235140",
     "appid": 1235140,
     "name": "Yakuza: Like a Dragon",

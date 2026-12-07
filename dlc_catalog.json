@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796628041,
-  "total_games": 54,
-  "total_dlcs": 779,
+  "updated_at": 1796639860,
+  "total_games": 55,
+  "total_dlcs": 781,
   "games": {
     "1086940": [
       "2378500",
@@ -12,6 +12,10 @@
       "1100740",
       "1100741",
       "1100750"
+    ],
+    "1113560": [
+      "1408390",
+      "1565100"
     ],
     "1235140": [
       "1253350",
@@ -4682,6 +4686,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "1408390": {
+      "appid": "1408390",
+      "name": "NieR Replicant 4 YoRHa",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1408390/header.jpg",
+      "parent": "1113560",
+      "store_visible": false,
+      "metadata_file": "1113560/DLCs/1408390.json",
+      "metadata_status": "appinfo"
+    },
     "1410760": {
       "appid": "1410760",
       "name": "Conan Exiles Enhanced - Exclusive Early Access War-torn Rhino",
@@ -4754,6 +4767,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1565100": {
+      "appid": "1565100",
+      "name": "AppID 1565100",
+      "image": "",
+      "parent": "1113560",
+      "store_visible": false,
+      "metadata_file": "1113560/DLCs/1565100.json",
+      "metadata_status": "parent_appinfo"
     },
     "1579150": {
       "appid": "1579150",
@@ -7227,6 +7249,14 @@
       "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1113560": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
