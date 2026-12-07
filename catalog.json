@@ -2914,6 +2914,71 @@
     "added_ts": 1793611259
   },
   {
+    "id": "game-2120900",
+    "appid": 2120900,
+    "name": "Fears to Fathom - Episode 3",
+    "developer": "Rayll",
+    "publisher": "Rayll",
+    "installdir": "Fears to Fathom - Episode 3",
+    "launch_exes": [
+      "Fears To Fathom - Carson House.exe"
+    ],
+    "launch_exe": "Fears To Fathom - Carson House.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "11736959",
+    "has_metadata": true,
+    "depot_base": 2120901,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2120900/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2120900/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "11736959",
+        "branch": "public",
+        "label": "Public - Build 11736959 (07/19/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "2120901"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796618729
+  },
+  {
     "id": "game-2121510",
     "appid": 2121510,
     "name": "Tenebris Somnia",
