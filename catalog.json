@@ -6150,6 +6150,74 @@
     "added_ts": 1794143478
   },
   {
+    "id": "game-2916700",
+    "appid": 2916700,
+    "name": "Attack on Titan 3 / A.O.T. 3",
+    "developer": "KOEI TECMO GAMES CO., LTD.",
+    "publisher": "KOEI TECMO GAMES CO., LTD.",
+    "installdir": "AOT3",
+    "launch_exes": [
+      "AOT3D.exe",
+      "AOT3.exe"
+    ],
+    "launch_exe": "AOT3D.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26917873",
+    "has_metadata": true,
+    "depot_base": 2916701,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2916700/b7fac268df18e16d8281f6abf487657451c6cb8b/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2916700/4f8050e28af7bfa290b187dda2ecf776db7b6c85/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26917873",
+        "branch": "public On Now!",
+        "label": "public On Now! - Build 26917873 (11/25/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2916701"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796620471
+  },
+  {
     "id": "game-295270",
     "appid": 295270,
     "name": "Football Manager 2015",
