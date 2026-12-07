@@ -1466,6 +1466,71 @@
     "added_ts": 1792390174
   },
   {
+    "id": "game-1763050",
+    "appid": 1763050,
+    "name": "Fears to Fathom - Episode 2",
+    "developer": "Rayll",
+    "publisher": "Rayll",
+    "installdir": "Fears to Fathom - Episode 2",
+    "launch_exes": [
+      "Fears To Fathom - Norwood Hitchhike.exe"
+    ],
+    "launch_exe": "Fears To Fathom - Norwood Hitchhike.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "11738415",
+    "has_metadata": true,
+    "depot_base": 1763051,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1763050/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1763050/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "11738415",
+        "branch": "public",
+        "label": "Public - Build 11738415 (07/19/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "1763051"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796618325
+  },
+  {
     "id": "game-1778820",
     "appid": 1778820,
     "name": "TEKKEN 8",
