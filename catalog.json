@@ -6225,6 +6225,71 @@
     "added_ts": 1794166202
   },
   {
+    "id": "game-2961530",
+    "appid": 2961530,
+    "name": "Fears to Fathom - Woodbury Getaway",
+    "developer": "Rayll Studios",
+    "publisher": "Rayll Studios",
+    "installdir": "Fears to Fathom - Woodbury Getaway",
+    "launch_exes": [
+      "Fears to Fathom - Woodbury Getaway.exe"
+    ],
+    "launch_exe": "Fears to Fathom - Woodbury Getaway.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "17902063",
+    "has_metadata": true,
+    "depot_base": 2961531,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2961530/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2961530/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "17902063",
+        "branch": "public",
+        "label": "Public - Build 17902063 (03/29/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "2961531"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796619208
+  },
+  {
     "id": "game-2988580",
     "appid": 2988580,
     "name": "Yakuza 0 Director's Cut",
