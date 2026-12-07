@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796579890,
-  "total_games": 53,
-  "total_dlcs": 776,
+  "updated_at": 1796628041,
+  "total_games": 54,
+  "total_dlcs": 779,
   "games": {
     "1086940": [
       "2378500",
@@ -336,6 +336,11 @@
     ],
     "2567870": [
       "4948760"
+    ],
+    "2661300": [
+      "3784940",
+      "3788090",
+      "5248770"
     ],
     "2669320": [
       "2680690",
@@ -6634,6 +6639,24 @@
       "store_visible": false,
       "metadata_file": "1778820/DLCs/3775990.json"
     },
+    "3784940": {
+      "appid": "3784940",
+      "name": "Grounded 2 Digital Artbook & Soundtrack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3784940/3223bd844f0450fa667201b132dc9138468482a6/header.jpg",
+      "parent": "2661300",
+      "store_visible": false,
+      "metadata_file": "2661300/DLCs/3784940.json",
+      "metadata_status": "appinfo"
+    },
+    "3788090": {
+      "appid": "3788090",
+      "name": "Grounded 2: Founder’s Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3788090/cd3d1c66e97b045ccb3d70343f2fbad150b0a2d4/header.jpg",
+      "parent": "2661300",
+      "store_visible": false,
+      "metadata_file": "2661300/DLCs/3788090.json",
+      "metadata_status": "appinfo"
+    },
     "3805230": {
       "appid": "3805230",
       "name": "The Outlast Trials - Porcelain Observer Pack",
@@ -7115,6 +7138,15 @@
       "store_visible": false,
       "metadata_file": "251570/DLCs/5239930.json"
     },
+    "5248770": {
+      "appid": "5248770",
+      "name": "Grounded 2 - Cereal Promotional Pack",
+      "image": "",
+      "parent": "2661300",
+      "store_visible": false,
+      "metadata_file": "2661300/DLCs/5248770.json",
+      "metadata_status": "appinfo"
+    },
     "5367280": {
       "appid": "5367280",
       "name": "PAYDAY 3: Guns Blazin' Crimebond",
@@ -7185,6 +7217,14 @@
       "discovered": 2,
       "stored": 2,
       "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2661300": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

@@ -1,0 +1,24 @@
+{
+  "_change_number": 39393690,
+  "_missing_token": false,
+  "_sha": "bc476d7b7263081aecbe263480e68fc0b4311325",
+  "_size": 392,
+  "appid": "5248770",
+  "common": {
+    "gameid": "5248770",
+    "name": "Grounded 2 - Cereal Promotional Pack",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2661300",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2661300",
+    "mustownapptopurchase": "2661300"
+  }
+}
