@@ -9142,6 +9142,88 @@
     "added_ts": 1796032300
   },
   {
+    "id": "game-376210",
+    "appid": 376210,
+    "name": "The Isle",
+    "developer": "Afterthought LLC",
+    "publisher": "Afterthought LLC",
+    "installdir": "The Isle",
+    "launch_exes": [
+      "TheIsle.exe",
+      "TheIsle.sh",
+      "TheIsle.app"
+    ],
+    "launch_exe": "TheIsle.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "8163187",
+    "has_metadata": true,
+    "depot_base": 376212,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/376210/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/376210/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "8163187",
+        "branch": "Đừng tải!! hiện tại bọn tôi upload lên đây nhằm test cr@ck online",
+        "label": "Đừng tải!! hiện tại bọn tôi upload lên đây nhằm test cr@ck online - Build 8163187 (02/08/2022)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228981",
+          "228982",
+          "228983",
+          "228984",
+          "228985",
+          "228986",
+          "228987",
+          "228988",
+          "228990",
+          "229004",
+          "229005",
+          "229006",
+          "229007",
+          "229020",
+          "229033",
+          "376212"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796699129
+  },
+  {
     "id": "game-40990",
     "appid": 40990,
     "name": "Mafia",
