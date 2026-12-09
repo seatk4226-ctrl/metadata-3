@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796817916,
-  "total_games": 57,
-  "total_dlcs": 839,
+  "updated_at": 1796837662,
+  "total_games": 58,
+  "total_dlcs": 857,
   "games": {
     "1086940": [
       "2378500",
@@ -26,6 +26,26 @@
       "1289192",
       "1289211",
       "1289234"
+    ],
+    "1238840": [
+      "1238850",
+      "1238851",
+      "1259490",
+      "1259491",
+      "1259492",
+      "1259493",
+      "1259494",
+      "1259495",
+      "1259496",
+      "1259497",
+      "1259498",
+      "1259499",
+      "1314760",
+      "1314761",
+      "1314762",
+      "1314763",
+      "1314764",
+      "1314765"
     ],
     "1260320": [
       "2342040",
@@ -4595,6 +4615,24 @@
       "store_visible": false,
       "metadata_file": "916440/DLCs/1210041.json"
     },
+    "1238850": {
+      "appid": "1238850",
+      "name": "Battlefield™ 1 Premium Pass",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1238850.json",
+      "metadata_status": "appinfo"
+    },
+    "1238851": {
+      "appid": "1238851",
+      "name": "Battlefield 1 ™ Shortcut Kit: Ultimate Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238851/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1238851.json",
+      "metadata_status": "appinfo"
+    },
     "1247680": {
       "appid": "1247680",
       "name": "Anno 1800 - Seat of Power",
@@ -4650,6 +4688,96 @@
       "parent": "812140",
       "store_visible": false,
       "metadata_file": "812140/DLCs/1254010.json"
+    },
+    "1259490": {
+      "appid": "1259490",
+      "name": "Battlefield 1 - Key",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259490.json",
+      "metadata_status": "appinfo"
+    },
+    "1259491": {
+      "appid": "1259491",
+      "name": "Battlefield 1 Revolution - Key",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259491.json",
+      "metadata_status": "appinfo"
+    },
+    "1259492": {
+      "appid": "1259492",
+      "name": "Battlefield 1 They Shall Not Pass",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259492.json",
+      "metadata_status": "appinfo"
+    },
+    "1259493": {
+      "appid": "1259493",
+      "name": "Battlefield 1 Turning Tides",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259493.json",
+      "metadata_status": "appinfo"
+    },
+    "1259494": {
+      "appid": "1259494",
+      "name": "Battlefield 1 Apocalypse",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259494.json",
+      "metadata_status": "appinfo"
+    },
+    "1259495": {
+      "appid": "1259495",
+      "name": "Battlefield 1 In the Name of the Tsar",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259495.json",
+      "metadata_status": "appinfo"
+    },
+    "1259496": {
+      "appid": "1259496",
+      "name": "Battlefield 1 Hellfighter Pack",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259496.json",
+      "metadata_status": "appinfo"
+    },
+    "1259497": {
+      "appid": "1259497",
+      "name": "Battlefield 1 Expansion Pack",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259497.json",
+      "metadata_status": "appinfo"
+    },
+    "1259498": {
+      "appid": "1259498",
+      "name": "Battlefield 1 Heroes of the Great War Bundle",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259498.json",
+      "metadata_status": "appinfo"
+    },
+    "1259499": {
+      "appid": "1259499",
+      "name": "Battlefield 1 Deluxe Upgrade",
+      "image": "",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1259499.json",
+      "metadata_status": "appinfo"
     },
     "1259670": {
       "appid": "1259670",
@@ -4715,6 +4843,60 @@
       "parent": "1235140",
       "store_visible": false,
       "metadata_file": "1235140/DLCs/1289234.json"
+    },
+    "1314760": {
+      "appid": "1314760",
+      "name": "Battlefield 1 Shortcut Kit: Assault Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1314760/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1314760.json",
+      "metadata_status": "appinfo"
+    },
+    "1314761": {
+      "appid": "1314761",
+      "name": "Battlefield 1 Shortcut Kit: Support Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1314761/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1314761.json",
+      "metadata_status": "appinfo"
+    },
+    "1314762": {
+      "appid": "1314762",
+      "name": "Battlefield 1 Shortcut Kit: Medic Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1314762/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1314762.json",
+      "metadata_status": "appinfo"
+    },
+    "1314763": {
+      "appid": "1314763",
+      "name": "Battlefield 1 Shortcut Kit: Scout Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1314763/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1314763.json",
+      "metadata_status": "appinfo"
+    },
+    "1314764": {
+      "appid": "1314764",
+      "name": "Battlefield 1 Shortcut Kit: Infantry Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1314764/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1314764.json",
+      "metadata_status": "appinfo"
+    },
+    "1314765": {
+      "appid": "1314765",
+      "name": "Battlefield 1 Shortcut Kit: Vehicle Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1314765/header.jpg",
+      "parent": "1238840",
+      "store_visible": false,
+      "metadata_file": "1238840/DLCs/1314765.json",
+      "metadata_status": "appinfo"
     },
     "1314950": {
       "appid": "1314950",
@@ -7857,6 +8039,14 @@
       "full_appinfo": 8,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "1238840": {
+      "discovered": 18,
+      "stored": 18,
+      "full_appinfo": 18,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
