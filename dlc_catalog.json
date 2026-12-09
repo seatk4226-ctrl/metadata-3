@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796639860,
-  "total_games": 55,
-  "total_dlcs": 781,
+  "updated_at": 1796817510,
+  "total_games": 56,
+  "total_dlcs": 830,
   "games": {
     "1086940": [
       "2378500",
@@ -70,6 +70,57 @@
     ],
     "1274570": [
       "1966630"
+    ],
+    "1295660": [
+      "2778060",
+      "3004650",
+      "3004660",
+      "3087220",
+      "3087240",
+      "3087250",
+      "3087260",
+      "3087270",
+      "3087280",
+      "3087290",
+      "3087300",
+      "3087310",
+      "3087320",
+      "3087330",
+      "3087350",
+      "3087370",
+      "3087380",
+      "3087390",
+      "3087400",
+      "3087410",
+      "3087420",
+      "3087430",
+      "3087440",
+      "3087460",
+      "3369860",
+      "3490290",
+      "3502600",
+      "3958320",
+      "3958330",
+      "3958340",
+      "3958350",
+      "3958360",
+      "3958370",
+      "3958380",
+      "4657090",
+      "4657100",
+      "4657110",
+      "4657120",
+      "4657130",
+      "4657140",
+      "4657150",
+      "4657160",
+      "5032500",
+      "5032530",
+      "5067840",
+      "5067850",
+      "5067860",
+      "5067870",
+      "5067880"
     ],
     "1304930": [
       "2328320",
@@ -6069,6 +6120,15 @@
       "store_visible": false,
       "metadata_file": "1778820/DLCs/2741990.json"
     },
+    "2778060": {
+      "appid": "2778060",
+      "name": "Sid Meier's Civilization VII: Deluxe Cosmetics Pack",
+      "image": "",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/2778060.json",
+      "metadata_status": "appinfo"
+    },
     "2891170": {
       "appid": "2891170",
       "name": "TEKKEN 8 - Lidia Sobieska",
@@ -6141,6 +6201,24 @@
       "store_visible": false,
       "metadata_file": "1086940/DLCs/2956320.json"
     },
+    "3004650": {
+      "appid": "3004650",
+      "name": "Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+      "image": "",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3004650.json",
+      "metadata_status": "appinfo"
+    },
+    "3004660": {
+      "appid": "3004660",
+      "name": "Sid Meier's Civilization® VII: Crossroads of the World Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3004660/b544eacdc6788435f94a815947a465033c57e06c/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3004660.json",
+      "metadata_status": "appinfo"
+    },
     "3008670": {
       "appid": "3008670",
       "name": "Poppy Playtime - Chapter 4",
@@ -6180,6 +6258,195 @@
       "parent": "1272080",
       "store_visible": false,
       "metadata_file": "1272080/DLCs/3055010.json"
+    },
+    "3087220": {
+      "appid": "3087220",
+      "name": "Sid Meier's Civilization VII: Xerxes (The Achaemenid) Persona",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087220/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087220.json",
+      "metadata_status": "appinfo"
+    },
+    "3087240": {
+      "appid": "3087240",
+      "name": "Sid Meier's Civilization® VII: Friedrich (Baroque) Persona",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087240/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087240.json",
+      "metadata_status": "appinfo"
+    },
+    "3087250": {
+      "appid": "3087250",
+      "name": "Sid Meier's Civilization® VII: Deluxe Content Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087250/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087250.json",
+      "metadata_status": "appinfo"
+    },
+    "3087260": {
+      "appid": "3087260",
+      "name": "Sid Meier's Civilization VII: Himiko (High Shaman) Persona",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087260/ac5206baefb789a69d8c8cb25fe7930030901bec/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087260.json",
+      "metadata_status": "appinfo"
+    },
+    "3087270": {
+      "appid": "3087270",
+      "name": "Sid Meier's Civilization VII: Ashoka (World Conqueror) Persona",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087270/d71b24cfda32400372eb18e808acc11d63095da4/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087270.json",
+      "metadata_status": "appinfo"
+    },
+    "3087280": {
+      "appid": "3087280",
+      "name": "Sid Meier's Civilization® VII: Carthage Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087280/cb0874be3097d0b3b2a96680ba306cda2c44e366/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087280.json",
+      "metadata_status": "appinfo"
+    },
+    "3087290": {
+      "appid": "3087290",
+      "name": "Sid Meier's Civilization® VII: Ada Lovelace Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087290/fb1903930f8bcbaa3e2bd1ca52045d40f4f396fb/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087290.json",
+      "metadata_status": "appinfo"
+    },
+    "3087300": {
+      "appid": "3087300",
+      "name": "Sid Meier's Civilization® VII: Great Britain Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087300/8887ea715c4e5e770cd793838fd9121c7ce2700c/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087300.json",
+      "metadata_status": "appinfo"
+    },
+    "3087310": {
+      "appid": "3087310",
+      "name": "Sid Meier's Civilization® VII: Simón Bolívar Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087310/1fb54dfc9e3001084e29a8293adbb51ec128ce07/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087310.json",
+      "metadata_status": "appinfo"
+    },
+    "3087320": {
+      "appid": "3087320",
+      "name": "Sid Meier's Civilization® VII: Bulgaria Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087320/cd04dba55916621127679d4b454f6280723ebef7/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087320.json",
+      "metadata_status": "appinfo"
+    },
+    "3087330": {
+      "appid": "3087330",
+      "name": "Sid Meier's Civilization® VII: Nepal Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087330/2132fb3c8337cee25903ab5a35654e1480a5d24e/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087330.json",
+      "metadata_status": "appinfo"
+    },
+    "3087350": {
+      "appid": "3087350",
+      "name": "Sid Meier's Civilization® VII: Crossroads of the World Collection - Wonder Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087350/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087350.json",
+      "metadata_status": "appinfo"
+    },
+    "3087370": {
+      "appid": "3087370",
+      "name": "Sid Meier's Civilization® VII: Genghis Khan Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087370/462356728d97fba648444ebfd333e060945f6f7e/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087370.json",
+      "metadata_status": "appinfo"
+    },
+    "3087380": {
+      "appid": "3087380",
+      "name": "Sid Meier's Civilization® VII: Dai Viet Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087380/1071197cdc74392a627b828fdf6195b6e53380d2/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087380.json",
+      "metadata_status": "appinfo"
+    },
+    "3087390": {
+      "appid": "3087390",
+      "name": "Sid Meier's Civilization® VII: Lakshmibai Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087390/b775f2abc57c72283979e3b0367cfddc0132b114/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087390.json",
+      "metadata_status": "appinfo"
+    },
+    "3087400": {
+      "appid": "3087400",
+      "name": "Sid Meier's Civilization® VII: Silla Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087400/2fabfe6f585e353e965708c9e3e66d933f7caac6/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087400.json",
+      "metadata_status": "appinfo"
+    },
+    "3087410": {
+      "appid": "3087410",
+      "name": "Sid Meier's Civilization® VII: Assyria Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087410/01b39ca53f30b978d0db67151afb2c87cf9e941f/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087410.json",
+      "metadata_status": "appinfo"
+    },
+    "3087420": {
+      "appid": "3087420",
+      "name": "Sid Meier's Civilization® VII: Qajar Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087420/1ad8498e247b9cecc354125642d9f3a201f20594/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087420.json",
+      "metadata_status": "appinfo"
+    },
+    "3087430": {
+      "appid": "3087430",
+      "name": "Sid Meier's Civilization® VII: Right to Rule Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087430/bf48ac668e51d55fcf7a2b9a4772fce4baf7db54/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087430.json",
+      "metadata_status": "appinfo"
+    },
+    "3087440": {
+      "appid": "3087440",
+      "name": "Sid Meier's Civilization® VII: Right to Rule Collection - Wonder Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087440/ff6377699b2d5ac2b57045fdc5af72c2576ec16c/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087440.json",
+      "metadata_status": "appinfo"
+    },
+    "3087460": {
+      "appid": "3087460",
+      "name": "Sid Meier's Civilization VII: Tecumseh and Shawnee Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3087460/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3087460.json",
+      "metadata_status": "appinfo"
     },
     "3102930": {
       "appid": "3102930",
@@ -6357,6 +6624,15 @@
       "store_visible": false,
       "metadata_file": "251570/DLCs/3314750.json"
     },
+    "3369860": {
+      "appid": "3369860",
+      "name": "Sid Meier's Civilization® VII: Tides of Power Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3369860/0a1773f824857677dae24fdfb61125388c885b1a/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3369860.json",
+      "metadata_status": "appinfo"
+    },
     "3399310": {
       "appid": "3399310",
       "name": "AppID 3399310",
@@ -6428,6 +6704,24 @@
       "parent": "251570",
       "store_visible": false,
       "metadata_file": "251570/DLCs/3486400.json"
+    },
+    "3490290": {
+      "appid": "3490290",
+      "name": "Sid Meier's Civilization® VII Upgrade to Founders Edition",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3490290/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3490290.json",
+      "metadata_status": "appinfo"
+    },
+    "3502600": {
+      "appid": "3502600",
+      "name": "Sid Meier's Civilization® VII Upgrade to Deluxe Edition",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3502600/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3502600.json",
+      "metadata_status": "appinfo"
     },
     "3518320": {
       "appid": "3518320",
@@ -6735,6 +7029,69 @@
       "store_visible": false,
       "metadata_file": "2669320/DLCs/3876160.json"
     },
+    "3958320": {
+      "appid": "3958320",
+      "name": "Sid Meier's Civilization® VII: Edward Teach Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958320/6502e5859039926c058193e09a55247bd6b77c8a/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958320.json",
+      "metadata_status": "appinfo"
+    },
+    "3958330": {
+      "appid": "3958330",
+      "name": "Sid Meier's Civilization® VII: Republic of Pirates Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958330/56f481e50dde747c0a131928253480f3b8f126d3/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958330.json",
+      "metadata_status": "appinfo"
+    },
+    "3958340": {
+      "appid": "3958340",
+      "name": "Sid Meier's Civilization® VII: Tonga Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958340/111b2eff5b8bcad378ae027e0cf7ad57274d33d2/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958340.json",
+      "metadata_status": "appinfo"
+    },
+    "3958350": {
+      "appid": "3958350",
+      "name": "Sid Meier's Civilization® VII: Sayyida al Hurra Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958350/2c261d4e4e7a7049304e2dd26aa9a6c53c949329/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958350.json",
+      "metadata_status": "appinfo"
+    },
+    "3958360": {
+      "appid": "3958360",
+      "name": "Sid Meier's Civilization® VII: Ottomans Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958360/76c3ce7e9e8f95568c59764a1e760c506a14f1ab/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958360.json",
+      "metadata_status": "appinfo"
+    },
+    "3958370": {
+      "appid": "3958370",
+      "name": "Sid Meier's Civilization® VII: Iceland Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958370/5c7e8a8fe2cea8182622d629c5ec7727852358b2/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958370.json",
+      "metadata_status": "appinfo"
+    },
+    "3958380": {
+      "appid": "3958380",
+      "name": "Civilization VII - CC3 Natural Wonders + Narrative Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3958380/841ff3b33dcfcadd482a8a086937ffafa8a9354e/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/3958380.json",
+      "metadata_status": "appinfo"
+    },
     "3971400": {
       "appid": "3971400",
       "name": "EA SPORTS FC™ 25 Football Ultimate Team™ reward",
@@ -6976,6 +7333,78 @@
       "store_visible": false,
       "metadata_file": "1272080/DLCs/4640190.json"
     },
+    "4657090": {
+      "appid": "4657090",
+      "name": "Sid Meier's Civilization® VII: Brush and Blade Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657090/a8bd695a1aa66f15a7b12b9883c0d161bce94e6e/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657090.json",
+      "metadata_status": "appinfo"
+    },
+    "4657100": {
+      "appid": "4657100",
+      "name": "Sid Meier's Civilization® VII: Toyotomi Hideyoshi Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657100/2dd642f5a5aeadc9ca0bb82d7fecf6bcf424699c/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657100.json",
+      "metadata_status": "appinfo"
+    },
+    "4657110": {
+      "appid": "4657110",
+      "name": "Sid Meier's Civilization® VII: Heian Japan Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657110/6fbbe0e64b6fbe0c9dd8388766798c95ea5c29d5/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657110.json",
+      "metadata_status": "appinfo"
+    },
+    "4657120": {
+      "appid": "4657120",
+      "name": "Sid Meier's Civilization® VII: Sengoku Japan Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657120/e2625489954d99943e20b7d270e8bfbdab076cbb/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657120.json",
+      "metadata_status": "appinfo"
+    },
+    "4657130": {
+      "appid": "4657130",
+      "name": "Sid Meier's Civilization® VII: Yi Sun-sin Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657130/74d1ac3552e998ca37c208a36a1e6096f04b57ef/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657130.json",
+      "metadata_status": "appinfo"
+    },
+    "4657140": {
+      "appid": "4657140",
+      "name": "Sid Meier's Civilization® VII: Goryeo",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657140/876cff631baf2dc32bb2b48193d4b7e063be4dea/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657140.json",
+      "metadata_status": "appinfo"
+    },
+    "4657150": {
+      "appid": "4657150",
+      "name": "Sid Meier's Civilization® VII: Joseon Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657150/2c23e0cb6e3fe0f181287d1c34e1caa23ac01ff0/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657150.json",
+      "metadata_status": "appinfo"
+    },
+    "4657160": {
+      "appid": "4657160",
+      "name": "Sid Meier's Civilization® VII: Brush and Blade Collection - Wonder Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4657160/449f4b4409c9256837e2cc668c97388340d1faa9/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/4657160.json",
+      "metadata_status": "appinfo"
+    },
     "4767590": {
       "appid": "4767590",
       "name": "The Beach Armor Set",
@@ -7120,6 +7549,69 @@
       "store_visible": false,
       "metadata_file": "3010850/DLCs/5028560.json"
     },
+    "5032500": {
+      "appid": "5032500",
+      "name": "Sid Meier's Civilization® VII: Earthrise",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5032500/3c4c15780d77ed266d14a4b547cc7a98c37d2b56/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5032500.json",
+      "metadata_status": "appinfo"
+    },
+    "5032530": {
+      "appid": "5032530",
+      "name": "Sid Meier's Civilization® VII: Hall of History Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5032530/68679c2ea0fe0644c1ac7b5a9666ce641ac83bc2/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5032530.json",
+      "metadata_status": "appinfo"
+    },
+    "5067840": {
+      "appid": "5067840",
+      "name": "Sid Meier's Civilization® VII: Elizabeth I Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5067840/f8c3fbbbcff17c234f3a84c0b3167e0ef4e388e7/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5067840.json",
+      "metadata_status": "appinfo"
+    },
+    "5067850": {
+      "appid": "5067850",
+      "name": "Sid Meier's Civilization® VII: George Washington Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5067850/e603fb4ecc9dd39253bbbe779bbe13d40188ccca/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5067850.json",
+      "metadata_status": "appinfo"
+    },
+    "5067860": {
+      "appid": "5067860",
+      "name": "Sid Meier's Civilization® VII: Gauls Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5067860/6e9f62bcd0895e26abf6c42579f614b5b9719ca9/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5067860.json",
+      "metadata_status": "appinfo"
+    },
+    "5067870": {
+      "appid": "5067870",
+      "name": "Sid Meier's Civilization® VII: Babylon Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5067870/c613261cfe4bddfa2358f105cf0b742acf351eae/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5067870.json",
+      "metadata_status": "appinfo"
+    },
+    "5067880": {
+      "appid": "5067880",
+      "name": "Sid Meier's Civilization® VII: England Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5067880/6c65124543797dab2669dbdaa0e5d36fa92e1292/header.jpg",
+      "parent": "1295660",
+      "store_visible": false,
+      "metadata_file": "1295660/DLCs/5067880.json",
+      "metadata_status": "appinfo"
+    },
     "5101770": {
       "appid": "5101770",
       "name": "PAYDAY 3: Brute Force Crimebond",
@@ -7257,6 +7749,14 @@
       "full_appinfo": 1,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "1295660": {
+      "discovered": 49,
+      "stored": 49,
+      "full_appinfo": 49,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }

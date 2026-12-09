@@ -1,0 +1,182 @@
+{
+  "_change_number": 37705815,
+  "_missing_token": false,
+  "_sha": "b7f7deb855acf8517a31584ddb1719df1a7167c7",
+  "_size": 4947,
+  "appid": "3490290",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Firaxis Games",
+        "type": "developer"
+      },
+      "1": {
+        "name": "2K",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "Sid Meier’s Civilization",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_13": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_36": "1",
+      "category_47": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_59": "1",
+      "category_61": "1",
+      "category_62": "1"
+    },
+    "controller_support": "full",
+    "gameid": "3490290",
+    "genres": {
+      "0": "28",
+      "1": "2"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "name": "Sid Meier's Civilization® VII Upgrade to Founders Edition",
+    "name_localized": {
+      "brazilian": "Sid Meier's Civilization® VII Upgrade da Edição a dos Fundadores",
+      "czech": "Sid Meier's Civilization® VII Upgrade edici Founders",
+      "danish": "Sid Meier's Civilization® VII Opgradering til Founders Edition",
+      "dutch": "Sid Meier's Civilization® VII Upgrade to Founders Edition",
+      "english": "Sid Meier's Civilization® VII Upgrade to Founders Edition",
+      "finnish": "Sid Meier's Civilization® VII Founders Edition -päivitys",
+      "french": "Sid Meier's Civilization® VII Mise à niveau de l'Édition Fondateurs",
+      "german": "Sid Meier's Civilization® VII Upgrade auf die Gründer-Edition",
+      "italian": "Sid Meier's Civilization® VII Upgrade a Founders Edition",
+      "japanese": "『シドマイヤーズ シヴィライゼーション® VII』創始者エディションへのアップグレード",
+      "koreana": "시드 마이어의 문명® VII 파운더스 에디션으로 업그레이드",
+      "latam": "Sid Meier's Civilization® VII Mejora de Edición Fundadores",
+      "norwegian": "Sid Meier’s Civilization® VII Oppgradering til Founders Edition",
+      "polish": "Sid Meier's Civilization® VII Ulepszenie do Edycji Założycieli",
+      "portuguese": "Sid Meier's Civilization® VII Upgrade para Founders Edition",
+      "russian": "Sid Meier's Civilization® VII Обновление издания до Founders",
+      "schinese": "《席德·梅尔的文明VII》奠基者版升级",
+      "spanish": "Sid Meier's Civilization® VII Mejora a Edición Fundadores",
+      "swedish": "Sid Meier's Civilization® VII Founders Edition-uppgraderingen",
+      "tchinese": "《席德·梅爾的文明帝國VII》開國元勛版升級",
+      "turkish": "Sid Meier's Civilization® VII Founders Edition'a Yükseltme",
+      "ukrainian": "Sid Meier's Civilization® VII Оновлення видання до Founders"
+    },
+    "osarch": "64",
+    "osextended": "macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos,linux",
+    "parent": "1295660",
+    "primary_genre": "28",
+    "releasestate": "released",
+    "review_percentage": "35",
+    "review_score": "4",
+    "small_capsule": {
+      "english": "9000f8cf38e32cc704fb93c7e9fb9d5b4890fc22/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1739228659",
+    "store_asset_mtime": "1738619903",
+    "store_screenshot": "ss_30a97ab0419387916f01ce6bc9525b061ae4b884.jpg",
+    "store_tags": {
+      "0": "9",
+      "1": "1741",
+      "10": "4328",
+      "11": "26921",
+      "12": "4711",
+      "13": "1775",
+      "14": "4598",
+      "15": "14139",
+      "16": "1678",
+      "17": "6310",
+      "18": "4252",
+      "19": "1036",
+      "2": "1670",
+      "3": "4364",
+      "4": "599",
+      "5": "3987",
+      "6": "1717",
+      "7": "1708",
+      "8": "4182",
+      "9": "3859"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Firaxis Games",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1295660",
+    "homepage": "https://civilization.2k.com/",
+    "mustownapptopurchase": "1295660",
+    "publisher": "2K"
+  }
+}

@@ -942,6 +942,140 @@
     "added_ts": 1792739191
   },
   {
+    "id": "game-1295660",
+    "appid": 1295660,
+    "name": "Sid Meier's Civilization VII",
+    "developer": "Firaxis Games",
+    "publisher": "2K",
+    "installdir": "Sid Meier's Civilization VII",
+    "launch_exes": [
+      "Base\\Binaries\\Win64\\Civ7_Win64_DX12_FinalRelease.exe",
+      "Civ7_Win64_DX12_FinalRelease.exe",
+      "Base\\Binaries\\Win64\\Civ7_Win64_Vulkan_FinalRelease.exe",
+      "Civ7_Win64_Vulkan_FinalRelease.exe",
+      "CivilizationVII.app\\Contents\\MacOS\\CivilizationVII",
+      "CivilizationVII",
+      "Base\\Binaries\\linux\\Civ7_linux_Vulkan.sh",
+      "Civ7_linux_Vulkan.sh",
+      "Base\\Binaries\\Win64\\Civ7_Win64_DX12_Release.exe",
+      "Civ7_Win64_DX12_Release.exe",
+      "\\Base\\Binaries\\Win64\\Civ7_Win64_DX12_Release.exe",
+      "Base\\Binaries\\Win64\\runCiv7.bat",
+      "runCiv7.bat",
+      "Base\\Binaries\\Win64\\runCiv7Vulkan.bat",
+      "runCiv7Vulkan.bat"
+    ],
+    "launch_exe": "Base\\Binaries\\Win64\\Civ7_Win64_DX12_FinalRelease.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26660673",
+    "has_metadata": true,
+    "depot_base": 1295661,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1295660/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1295660/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26660673",
+        "branch": "public Update 1.5.1 Hotfix – November 19, 2026",
+        "label": "public Update 1.5.1 Hotfix – November 19, 2026 - Build 26660673 (11/14/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "1295661",
+          "1295662",
+          "1295663",
+          "1295665",
+          "1295666"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "25516395",
+        "branch": "public Update 1.5.0 Hotfix - September 30, 2026",
+        "label": "public Update 1.5.0 Hotfix - September 30, 2026 - Build 25516395 (09/25/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "1295661",
+          "1295662",
+          "1295663",
+          "1295665",
+          "1295666"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "24661151",
+        "branch": "public Update 1.4.2 Hotfix - August 13, 2026",
+        "label": "public Update 1.4.2 Hotfix - August 13, 2026 - Build 24661151 (08/11/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "1295661",
+          "1295662",
+          "1295663",
+          "1295665",
+          "1295666"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796817498
+  },
+  {
     "id": "game-1304930",
     "appid": 1304930,
     "name": "The Outlast Trials",

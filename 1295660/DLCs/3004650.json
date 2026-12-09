@@ -1,0 +1,50 @@
+{
+  "_change_number": 27540059,
+  "_missing_token": false,
+  "_sha": "c84b404eef975ad674a087e0431cb9cf57998eb2",
+  "_size": 2260,
+  "appid": "3004650",
+  "common": {
+    "gameid": "3004650",
+    "name": "Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+    "name_localized": {
+      "brazilian": "Sid Meier's Civilization® VII: Pacote Cosmético dos Fundadores",
+      "czech": "Kosmetický balíček Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+      "danish": "Sid Meier's Civilization® VII: Founders-pakke med kosmetiske genstande",
+      "dutch": "Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+      "english": "Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+      "finnish": "Sid Meier's Civilization® VII: Founders -kosmetiikkapaketti",
+      "french": "Sid Meier's Civilization® VII : Pack cosmétique Fondateurs",
+      "german": "Sid Meier's Civilization® VII: Gründer-Kosmetik-Pack",
+      "italian": "Sid Meier's Civilization® VII: Pacchetto contenuti Founders",
+      "japanese": "『シドマイヤーズ シヴィライゼーション® VII』創始者版 カスタマイズパック",
+      "koreana": "시드 마이어의 문명® VII: 파운더스 꾸미기 팩",
+      "latam": "Sid Meier's Civilization® VII: Pack de Cosméticos de Fundadores",
+      "norwegian": "Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+      "polish": "Sid Meier's Civilization® VII: Pakiet Kosmetyczny Założycieli",
+      "portuguese": "Sid Meier's Civilization® VII: Founders Cosmetics Pack",
+      "russian": "Sid Meier's Civilization® VII: набор косметики Founders",
+      "schinese": "《席德·梅尔的文明®VII》：奠基者外观包",
+      "spanish": "Sid Meier's Civilization® VII: Pack de estilo de Fundadores",
+      "swedish": "Sid Meier's Civilization® VII Founders kosmetikpaket",
+      "tchinese": "《席德·梅爾的文明帝國®VII》開國元勛外觀包",
+      "turkish": "Sid Meier's Civilization® VII: Founders Kozmetik Paketi",
+      "ukrainian": "Sid Meier's Civilization® VII: косметичний набір Founders "
+    },
+    "osarch": "64",
+    "osextended": "macosapplesilicon,macosnotarized",
+    "oslist": "windows,macos,linux",
+    "parent": "1295660",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "9",
+      "1": "599"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1295660",
+    "mustownapptopurchase": "1295660"
+  }
+}
