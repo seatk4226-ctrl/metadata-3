@@ -1,0 +1,150 @@
+{
+  "_change_number": 41959435,
+  "_missing_token": false,
+  "_sha": "9fc1f59cdbf2e3984c9df8e18b36df432af24004",
+  "_size": 2868,
+  "appid": "4465910",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Obsidian Entertainment",
+        "type": "developer"
+      },
+      "1": {
+        "name": "XBOX Game Studios",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_15": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_29": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_62": "1",
+      "category_65": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_78": "1",
+      "category_79": "1"
+    },
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "2",
+      "1": "5"
+    },
+    "controller_support": "full",
+    "gameid": "4465910",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "a4432480ddd473288359023c94bf674e28a90af2/header.jpg"
+    },
+    "name": "The Outer Worlds 2: Side Effects Guaranteed",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1449110",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "58",
+    "review_score": "5",
+    "small_capsule": {
+      "english": "36fc6d6bef3b887e5fc84bf73e2ec9ec8b3d8829/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1796237996",
+    "store_asset_mtime": "1796402018",
+    "store_screenshot": "92da12dbe4245308addc588a4ca62c5b843d4bc2/ss_92da12dbe4245308addc588a4ca62c5b843d4bc2.jpg",
+    "store_tags": {
+      "0": "122",
+      "1": "4182",
+      "10": "4747",
+      "11": "4345",
+      "12": "6426",
+      "13": "1742",
+      "14": "1697",
+      "15": "4845",
+      "16": "1755",
+      "17": "1774",
+      "18": "5030",
+      "19": "1685",
+      "2": "1695",
+      "3": "4231",
+      "4": "3834",
+      "5": "3839",
+      "6": "21",
+      "7": "19",
+      "8": "4667",
+      "9": "3942"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Obsidian Entertainment",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1449110",
+    "mustownapptopurchase": "1449110",
+    "publisher": "XBOX Game Studios"
+  }
+}

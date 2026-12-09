@@ -1,0 +1,134 @@
+{
+  "_change_number": 41170828,
+  "_missing_token": false,
+  "_sha": "1e81839c8dc88d7357c2a9b8df4ab2aef244abe9",
+  "_size": 2598,
+  "appid": "4891270",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Obsidian Entertainment",
+        "type": "developer"
+      },
+      "1": {
+        "name": " Xbox Game Studios",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_15": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_29": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_62": "1",
+      "category_65": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_78": "1",
+      "category_79": "1"
+    },
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "2",
+      "1": "5"
+    },
+    "controller_support": "full",
+    "gameid": "4891270",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "be52d4479bbc366b7971b738a731c477a323c985/header.jpg"
+    },
+    "name": "The Outer Worlds 2 - Upgrade Bundle",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1449110",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "season_pass": "1",
+    "small_capsule": {
+      "english": "38dbc2eb18701c742b2ef4217a934a1187c9baba/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1794935057",
+    "store_asset_mtime": "1782310682",
+    "store_screenshot": "e88951d02404361b602a29e239e63365f4809cf6/ss_e88951d02404361b602a29e239e63365f4809cf6.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122",
+      "3": "4345",
+      "4": "4667"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Obsidian Entertainment",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1449110",
+    "mustownapptopurchase": "1449110",
+    "publisher": " Xbox Game Studios"
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796817510,
-  "total_games": 56,
-  "total_dlcs": 830,
+  "updated_at": 1796817916,
+  "total_games": 57,
+  "total_dlcs": 839,
   "games": {
     "1086940": [
       "2378500",
@@ -131,6 +131,17 @@
       "3805250",
       "3805260",
       "3805270"
+    ],
+    "1449110": [
+      "3729850",
+      "3729860",
+      "3729880",
+      "3729910",
+      "3938110",
+      "4055350",
+      "4465910",
+      "4891270",
+      "4416210"
     ],
     "1643320": [
       "1661620",
@@ -6939,6 +6950,42 @@
       "store_visible": false,
       "metadata_file": "1272080/DLCs/3679630.json"
     },
+    "3729850": {
+      "appid": "3729850",
+      "name": "The Outer Worlds 2 – Digital Artbook & Soundtrack",
+      "image": "",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/3729850.json",
+      "metadata_status": "appinfo"
+    },
+    "3729860": {
+      "appid": "3729860",
+      "name": "The Outer Worlds 2 - Corporate Appreciation Premium Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3729860/40d0404ed7c8a6ff4b1b0971bee2e60f18b6ffe9/header.jpg",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/3729860.json",
+      "metadata_status": "appinfo"
+    },
+    "3729880": {
+      "appid": "3729880",
+      "name": "The Outer Worlds 2 - DLC Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3729880/022fa5c148bbc3bbff9d6afa75e9ac945f0ac600/header.jpg",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/3729880.json",
+      "metadata_status": "appinfo"
+    },
+    "3729910": {
+      "appid": "3729910",
+      "name": "The Outer Worlds 2 - Commander Zane’s Battle Pack",
+      "image": "",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/3729910.json",
+      "metadata_status": "appinfo"
+    },
     "3765020": {
       "appid": "3765020",
       "name": "S.T.A.L.K.E.R. 2: Cost of Hope",
@@ -7029,6 +7076,15 @@
       "store_visible": false,
       "metadata_file": "2669320/DLCs/3876160.json"
     },
+    "3938110": {
+      "appid": "3938110",
+      "name": "The Outer Worlds 2 Pet Tie-in",
+      "image": "",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/3938110.json",
+      "metadata_status": "appinfo"
+    },
     "3958320": {
       "appid": "3958320",
       "name": "Sid Meier's Civilization® VII: Edward Teach Pack",
@@ -7115,6 +7171,15 @@
       "parent": "1778820",
       "store_visible": false,
       "metadata_file": "1778820/DLCs/4001570.json"
+    },
+    "4055350": {
+      "appid": "4055350",
+      "name": "The Outer Worlds 2 Pet Tie-in 2",
+      "image": "",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/4055350.json",
+      "metadata_status": "appinfo"
     },
     "4059840": {
       "appid": "4059840",
@@ -7268,6 +7333,24 @@
       "parent": "3500390",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "4416210": {
+      "appid": "4416210",
+      "name": "AppID 4416210",
+      "image": "",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/4416210.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "4465910": {
+      "appid": "4465910",
+      "name": "The Outer Worlds 2: Side Effects Guaranteed",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4465910/a4432480ddd473288359023c94bf674e28a90af2/header.jpg",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/4465910.json",
+      "metadata_status": "appinfo"
     },
     "4486910": {
       "appid": "4486910",
@@ -7500,6 +7583,15 @@
       "parent": "460930",
       "store_visible": false,
       "metadata_file": "460930/DLCs/4784450.json"
+    },
+    "4891270": {
+      "appid": "4891270",
+      "name": "The Outer Worlds 2 - Upgrade Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4891270/be52d4479bbc366b7971b738a731c477a323c985/header.jpg",
+      "parent": "1449110",
+      "store_visible": false,
+      "metadata_file": "1449110/DLCs/4891270.json",
+      "metadata_status": "appinfo"
     },
     "4924490": {
       "appid": "4924490",
@@ -7757,6 +7849,14 @@
       "full_appinfo": 49,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1449110": {
+      "discovered": 9,
+      "stored": 9,
+      "full_appinfo": 8,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }

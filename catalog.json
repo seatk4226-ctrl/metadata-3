@@ -1145,6 +1145,82 @@
     "added_ts": 1793610308
   },
   {
+    "id": "game-1449110",
+    "appid": 1449110,
+    "name": "The Outer Worlds 2",
+    "developer": "Obsidian Entertainment",
+    "publisher": "Xbox Game Studios",
+    "installdir": "TheOuterWorlds2",
+    "launch_exes": [
+      "TheOuterWorlds2Dev.exe",
+      "TheOuterWorlds2Test.exe",
+      "ArkansasTest.exe",
+      "Arkansas.exe",
+      "ArkansasDev.exe",
+      "TheOuterWorlds2.exe",
+      "Artbook/TOW2Artbook.exe",
+      "TOW2Artbook.exe"
+    ],
+    "launch_exe": "TheOuterWorlds2Dev.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26780545",
+    "has_metadata": true,
+    "depot_base": 1449111,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1449110/71710d0ac331340ac2b639d1221224c5c6944acb/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1449110/632296e3468658b44302b3290bb1cd213e478e1f/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26780545",
+        "branch": "public",
+        "label": "Public - Build 26780545 (11/19/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "1449111",
+          "3729850",
+          "4465910"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796817907
+  },
+  {
     "id": "game-1468810",
     "appid": 1468810,
     "name": "鬼谷八荒 Tale of Immortal",

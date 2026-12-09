@@ -1,0 +1,22 @@
+{
+  "_change_number": 31955461,
+  "_missing_token": false,
+  "_sha": "af4ffc8c7236202ee35c37a0154e11a053949b76",
+  "_size": 348,
+  "appid": "3938110",
+  "common": {
+    "gameid": "3938110",
+    "name": "The Outer Worlds 2 Pet Tie-in",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1449110",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1449110",
+    "mustownapptopurchase": "1449110"
+  }
+}

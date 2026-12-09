@@ -1,0 +1,91 @@
+{
+  "_change_number": 40144710,
+  "_missing_token": false,
+  "_sha": "ef6f414999b56b32cf78286cc75aec239e6589f2",
+  "_size": 2298,
+  "appid": "3729880",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Obsidian Entertainment",
+        "type": "developer"
+      },
+      "1": {
+        "name": " Xbox Game Studios",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_23": "1",
+      "category_28": "1"
+    },
+    "controller_support": "full",
+    "gameid": "3729880",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "022fa5c148bbc3bbff9d6afa75e9ac945f0ac600/header.jpg"
+    },
+    "name": "The Outer Worlds 2 - DLC Pass ",
+    "name_localized": {
+      "brazilian": "The Outer Worlds 2 - Passe de DLC ",
+      "french": "The Outer Worlds 2 – passe de contenu téléchargeable ",
+      "japanese": "『The Outer Worlds 2』—DLCパス ",
+      "koreana": "The Outer Worlds 2 - DLC 패스 ",
+      "latam": "The Outer Worlds 2 - Pase de contenido descargable ",
+      "norwegian": "The Outer Worlds 2 – Nedlastingspass ",
+      "polish": "The Outer Worlds 2 – przepustka DLC ",
+      "russian": "The Outer Worlds 2 — DLC-пропуск ",
+      "schinese": "《天外世界2》 - DLC通行证 ",
+      "spanish": "The Outer Worlds 2: pase de contenido descargable ",
+      "tchinese": "《The Outer Worlds 2》- DLC 通行證 ",
+      "ukrainian": "The Outer Worlds 2 — DLC-пропуск "
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1449110",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "a59446fcce5cbdd480cc0b395f76114ecd3ea121/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1761758160",
+    "store_asset_mtime": "1758189478",
+    "store_screenshot": "28c22a02a2c6341d94372826b24e163e59d4154c/ss_28c22a02a2c6341d94372826b24e163e59d4154c.jpg",
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Obsidian Entertainment",
+    "dlcforappid": "1449110",
+    "mustownapptopurchase": "1449110",
+    "publisher": " Xbox Game Studios"
+  }
+}
