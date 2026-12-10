@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796916645,
-  "total_games": 61,
-  "total_dlcs": 890,
+  "updated_at": 1796917884,
+  "total_games": 62,
+  "total_dlcs": 909,
   "games": {
     "1086940": [
       "2378500",
@@ -788,6 +788,27 @@
       "514683",
       "514684",
       "514685"
+    ],
+    "488790": [
+      "564780",
+      "564790",
+      "564791",
+      "564792",
+      "564793",
+      "564794",
+      "729590",
+      "732560",
+      "732570",
+      "732580",
+      "732590",
+      "732600",
+      "732610",
+      "732620",
+      "732630",
+      "732640",
+      "732650",
+      "797320",
+      "797321"
     ],
     "489830": [
       "598120",
@@ -2925,6 +2946,60 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "564780": {
+      "appid": "564780",
+      "name": "South Park The Fractured But Whole - Danger Deck",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564780/header.jpg",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/564780.json",
+      "metadata_status": "appinfo"
+    },
+    "564790": {
+      "appid": "564790",
+      "name": "South Park The Fractured But Whole - From Dusk Till Casa Bonita",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564790/header.jpg",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/564790.json",
+      "metadata_status": "appinfo"
+    },
+    "564791": {
+      "appid": "564791",
+      "name": "South Park The Fractured But Whole - Bring the Crunch",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564791/header.jpg",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/564791.json",
+      "metadata_status": "appinfo"
+    },
+    "564792": {
+      "appid": "564792",
+      "name": "South Park: The Fractured But Whole - Towelie: Your Gaming Bud",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564792/header.jpg",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/564792.json",
+      "metadata_status": "appinfo"
+    },
+    "564793": {
+      "appid": "564793",
+      "name": "South Park: The Fractured but Whole - Relics of Zaron",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564793/header.jpg",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/564793.json",
+      "metadata_status": "appinfo"
+    },
+    "564794": {
+      "appid": "564794",
+      "name": "South Park: The Fractured but Whole - Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/564794/header.jpg",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/564794.json",
+      "metadata_status": "appinfo"
+    },
     "573830": {
       "appid": "573830",
       "name": "Tom Clancy's Ghost Recon Wildlands - Season Pass",
@@ -3613,6 +3688,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "729590": {
+      "appid": "729590",
+      "name": "South Park The Fractured But Whole - Super Streamer Starter Pack",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/729590.json",
+      "metadata_status": "appinfo"
+    },
     "729730": {
       "appid": "729730",
       "name": "AppID 729730",
@@ -3620,6 +3704,96 @@
       "parent": "460930",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "732560": {
+      "appid": "732560",
+      "name": "AppID 732560",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732560.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "732570": {
+      "appid": "732570",
+      "name": "South Park The Fractured But Whole - From Dusk Till Casa Bonita - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732570.json",
+      "metadata_status": "appinfo"
+    },
+    "732580": {
+      "appid": "732580",
+      "name": "AppID 732580",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732580.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "732590": {
+      "appid": "732590",
+      "name": "South Park The Fractured But Whole - Relics of Zaron - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732590.json",
+      "metadata_status": "appinfo"
+    },
+    "732600": {
+      "appid": "732600",
+      "name": "AppID 732600",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732600.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "732610": {
+      "appid": "732610",
+      "name": "South Park The Fractured But Whole - Season Pass - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732610.json",
+      "metadata_status": "appinfo"
+    },
+    "732620": {
+      "appid": "732620",
+      "name": "South Park The Fractured But Whole - Standard Prepurchase - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732620.json",
+      "metadata_status": "appinfo"
+    },
+    "732630": {
+      "appid": "732630",
+      "name": "South Park The Fractured But Whole - Gold Prepurchase - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732630.json",
+      "metadata_status": "appinfo"
+    },
+    "732640": {
+      "appid": "732640",
+      "name": "South Park The Fractured But Whole - Standard - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732640.json",
+      "metadata_status": "appinfo"
+    },
+    "732650": {
+      "appid": "732650",
+      "name": "South Park The Fractured But Whole - Gold - Uplay Activation",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/732650.json",
+      "metadata_status": "appinfo"
     },
     "733960": {
       "appid": "733960",
@@ -4144,6 +4318,24 @@
       "store_visible": false,
       "metadata_file": "440900/DLCs/788220.json",
       "metadata_status": "appinfo"
+    },
+    "797320": {
+      "appid": "797320",
+      "name": "AppID 797320",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/797320.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "797321": {
+      "appid": "797321",
+      "name": "AppID 797321",
+      "image": "",
+      "parent": "488790",
+      "store_visible": false,
+      "metadata_file": "488790/DLCs/797321.json",
+      "metadata_status": "parent_appinfo"
     },
     "821090": {
       "appid": "821090",
@@ -8418,6 +8610,14 @@
       "full_appinfo": 9,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "488790": {
+      "discovered": 19,
+      "stored": 19,
+      "full_appinfo": 14,
+      "steam_store": 0,
+      "parent_appinfo": 5,
       "missing_files": []
     }
   }

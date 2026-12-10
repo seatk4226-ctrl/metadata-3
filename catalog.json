@@ -12231,6 +12231,104 @@
     "added_ts": 1794223715
   },
   {
+    "id": "game-488790",
+    "appid": 488790,
+    "name": "South Park The Fractured But Whole",
+    "developer": "Ubisoft San Francisco",
+    "publisher": "Ubisoft",
+    "installdir": "South Park The Fractured But Whole",
+    "launch_exes": [
+      "SouthPark_TFBW.exe",
+      "Camel_x64_Final.exe"
+    ],
+    "launch_exe": "SouthPark_TFBW.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "11479433",
+    "has_metadata": true,
+    "depot_base": 488791,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/488790/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/488790/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "11479433",
+        "branch": "public",
+        "label": "Public - Build 11479433 (06/15/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228983",
+          "228984",
+          "228990",
+          "488791",
+          "488792",
+          "488793",
+          "1716751"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "2942431",
+        "branch": "public",
+        "label": "Public - Build 2942431 (07/13/2018)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228983",
+          "228984",
+          "228990",
+          "488791",
+          "488792",
+          "488793",
+          "1716751"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796917864
+  },
+  {
     "id": "game-489830",
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
