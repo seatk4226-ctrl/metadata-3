@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796917884,
-  "total_games": 62,
-  "total_dlcs": 909,
+  "updated_at": 1796919353,
+  "total_games": 63,
+  "total_dlcs": 925,
   "games": {
     "1086940": [
       "2378500",
@@ -50,6 +50,24 @@
       "1314763",
       "1314764",
       "1314765"
+    ],
+    "1238880": [
+      "1238890",
+      "1238891",
+      "1279010",
+      "1279011",
+      "1279012",
+      "1279013",
+      "1279340",
+      "1279341",
+      "1279350",
+      "1279351",
+      "1279352",
+      "1279353",
+      "1279354",
+      "1279355",
+      "1279356",
+      "1279357"
     ],
     "1260320": [
       "2342040",
@@ -5062,6 +5080,24 @@
       "metadata_file": "1238840/DLCs/1238851.json",
       "metadata_status": "appinfo"
     },
+    "1238890": {
+      "appid": "1238890",
+      "name": "AppID 1238890",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1238890.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1238891": {
+      "appid": "1238891",
+      "name": "Battlefield™ Hardline Ultimate Shortcut Unlock",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238891/header.jpg",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1238891.json",
+      "metadata_status": "appinfo"
+    },
     "1247680": {
       "appid": "1247680",
       "name": "Anno 1800 - Seat of Power",
@@ -5241,6 +5277,132 @@
       "store_visible": false,
       "metadata_file": "440900/DLCs/1265640.json",
       "metadata_status": "appinfo"
+    },
+    "1279010": {
+      "appid": "1279010",
+      "name": "AppID 1279010",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279010.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279011": {
+      "appid": "1279011",
+      "name": "AppID 1279011",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279011.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279012": {
+      "appid": "1279012",
+      "name": "AppID 1279012",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279012.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279013": {
+      "appid": "1279013",
+      "name": "AppID 1279013",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279013.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279340": {
+      "appid": "1279340",
+      "name": "AppID 1279340",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279340.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279341": {
+      "appid": "1279341",
+      "name": "AppID 1279341",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279341.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279350": {
+      "appid": "1279350",
+      "name": "AppID 1279350",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279350.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279351": {
+      "appid": "1279351",
+      "name": "AppID 1279351",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279351.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279352": {
+      "appid": "1279352",
+      "name": "AppID 1279352",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279352.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279353": {
+      "appid": "1279353",
+      "name": "AppID 1279353",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279353.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279354": {
+      "appid": "1279354",
+      "name": "AppID 1279354",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279354.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279355": {
+      "appid": "1279355",
+      "name": "AppID 1279355",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279355.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279356": {
+      "appid": "1279356",
+      "name": "AppID 1279356",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279356.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1279357": {
+      "appid": "1279357",
+      "name": "AppID 1279357",
+      "image": "",
+      "parent": "1238880",
+      "store_visible": false,
+      "metadata_file": "1238880/DLCs/1279357.json",
+      "metadata_status": "parent_appinfo"
     },
     "1289190": {
       "appid": "1289190",
@@ -8618,6 +8780,14 @@
       "full_appinfo": 14,
       "steam_store": 0,
       "parent_appinfo": 5,
+      "missing_files": []
+    },
+    "1238880": {
+      "discovered": 16,
+      "stored": 16,
+      "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 15,
       "missing_files": []
     }
   }
