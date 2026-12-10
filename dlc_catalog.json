@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796919353,
-  "total_games": 63,
-  "total_dlcs": 925,
+  "updated_at": 1796925704,
+  "total_games": 64,
+  "total_dlcs": 940,
   "games": {
     "1086940": [
       "2378500",
@@ -464,6 +464,23 @@
       "3654680",
       "3876160",
       "3971400"
+    ],
+    "2679460": [
+      "2924400",
+      "2924410",
+      "2924420",
+      "2924430",
+      "2924440",
+      "2924450",
+      "2924460",
+      "2924470",
+      "2924480",
+      "2924490",
+      "2999630",
+      "2999640",
+      "2999650",
+      "2999660",
+      "4128470"
     ],
     "2688950": [
       "3091180",
@@ -6995,6 +7012,96 @@
       "store_visible": false,
       "metadata_file": "2669320/DLCs/2898450.json"
     },
+    "2924400": {
+      "appid": "2924400",
+      "name": "Metaphor: ReFantazio - Shujin Academy School Uniform (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924400/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924400.json",
+      "metadata_status": "appinfo"
+    },
+    "2924410": {
+      "appid": "2924410",
+      "name": "Metaphor: ReFantazio - Yasogami High School Uniform (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924410/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924410.json",
+      "metadata_status": "appinfo"
+    },
+    "2924420": {
+      "appid": "2924420",
+      "name": "Metaphor: ReFantazio - Gekkoukan High School Uniform (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924420/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924420.json",
+      "metadata_status": "appinfo"
+    },
+    "2924430": {
+      "appid": "2924430",
+      "name": "Metaphor: ReFantazio - Seven Sisters High School Uniform (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924430/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924430.json",
+      "metadata_status": "appinfo"
+    },
+    "2924440": {
+      "appid": "2924440",
+      "name": "Metaphor: ReFantazio - St. Hermelin High School Uniform (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924440/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924440.json",
+      "metadata_status": "appinfo"
+    },
+    "2924450": {
+      "appid": "2924450",
+      "name": "Metaphor: ReFantazio - Jouin High School Uniform (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924450/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924450.json",
+      "metadata_status": "appinfo"
+    },
+    "2924460": {
+      "appid": "2924460",
+      "name": "Metaphor: ReFantazio - Samurai Garb (7), Battle BGM & Battle Jingle Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924460/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924460.json",
+      "metadata_status": "appinfo"
+    },
+    "2924470": {
+      "appid": "2924470",
+      "name": "Metaphor: ReFantazio - Etrian Odyssey Class Costumes (7) & Battle BGM Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924470/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924470.json",
+      "metadata_status": "appinfo"
+    },
+    "2924480": {
+      "appid": "2924480",
+      "name": "Metaphor: ReFantazio - Archetype EXP Chest Set",
+      "image": "",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924480.json",
+      "metadata_status": "appinfo"
+    },
+    "2924490": {
+      "appid": "2924490",
+      "name": "Metaphor: ReFantazio - Adventurer’s Journey Pack",
+      "image": "",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2924490.json",
+      "metadata_status": "appinfo"
+    },
     "2956320": {
       "appid": "2956320",
       "name": "BG3 Toolkit Data",
@@ -7002,6 +7109,42 @@
       "parent": "1086940",
       "store_visible": false,
       "metadata_file": "1086940/DLCs/2956320.json"
+    },
+    "2999630": {
+      "appid": "2999630",
+      "name": "Metaphor: ReFantazio - Digital Artbook",
+      "image": "",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2999630.json",
+      "metadata_status": "appinfo"
+    },
+    "2999640": {
+      "appid": "2999640",
+      "name": "Metaphor: ReFantazio - Digital Soundtrack",
+      "image": "",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2999640.json",
+      "metadata_status": "appinfo"
+    },
+    "2999650": {
+      "appid": "2999650",
+      "name": "Atlus 35th Digital History Book",
+      "image": "",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2999650.json",
+      "metadata_status": "appinfo"
+    },
+    "2999660": {
+      "appid": "2999660",
+      "name": "Atlus 35th Digital All-Time Best Soundtrack",
+      "image": "",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/2999660.json",
+      "metadata_status": "appinfo"
     },
     "3004650": {
       "appid": "3004650",
@@ -8048,6 +8191,15 @@
       "store_visible": false,
       "metadata_file": "3280350/DLCs/4119250.json"
     },
+    "4128470": {
+      "appid": "4128470",
+      "name": "Metaphor: ReFantazio - Essential Digital Strategy Guide",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4128470/d7f82c619827b9d121d62be09096a7e1fa61fb9d/header.jpg",
+      "parent": "2679460",
+      "store_visible": false,
+      "metadata_file": "2679460/DLCs/4128470.json",
+      "metadata_status": "appinfo"
+    },
     "4129090": {
       "appid": "4129090",
       "name": "TEKKEN 8 - Character Costume: Aurora Outfit Pack",
@@ -8788,6 +8940,14 @@
       "full_appinfo": 1,
       "steam_store": 0,
       "parent_appinfo": 15,
+      "missing_files": []
+    },
+    "2679460": {
+      "discovered": 15,
+      "stored": 15,
+      "full_appinfo": 15,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }

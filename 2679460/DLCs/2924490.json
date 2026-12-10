@@ -1,0 +1,62 @@
+{
+  "_change_number": 32936622,
+  "_missing_token": false,
+  "_sha": "b5256a550b671c126dff02b87ea2c2d4835e138e",
+  "_size": 1414,
+  "appid": "2924490",
+  "common": {
+    "gameid": "2924490",
+    "name": "Metaphor: ReFantazio - Adventurer’s Journey Pack",
+    "name_localized": {
+      "brazilian": "Pacote de Jornada do Aventureiro",
+      "czech": "Balíček Adventurer’s Journey Pack",
+      "french": "Pack Voyage de l'aventurier",
+      "german": "Abenteurer-Reisepaket",
+      "italian": "Pacchetto viaggio dell'avventuriero",
+      "japanese": "メタファー：リファンタジオ 旅の仕送りセット",
+      "koreana": "메타포: 리판타지오 여행 지원 물자 세트",
+      "russian": "Набор искателя приключений",
+      "schinese": "暗喻幻想：ReFantazio 旅行补助套装",
+      "spanish": "Paquete de viaje de aventurero",
+      "tchinese": "暗喻幻想：ReFantazio 旅行資助套組"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2679460",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "122",
+      "10": "4434",
+      "11": "1742",
+      "12": "1697",
+      "13": "10695",
+      "14": "17305",
+      "15": "1720",
+      "16": "3834",
+      "17": "4305",
+      "18": "6815",
+      "19": "1684",
+      "2": "21",
+      "3": "4085",
+      "4": "4231",
+      "5": "1741",
+      "6": "16689",
+      "7": "4604",
+      "8": "4325",
+      "9": "4182"
+    },
+    "type": "DLC"
+  },
+  "depots": {
+    "2924490": {
+      "dlcappid": "2924490"
+    }
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2679460",
+    "mustownapptopurchase": "2679460"
+  }
+}

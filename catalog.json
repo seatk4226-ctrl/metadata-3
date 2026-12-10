@@ -7147,6 +7147,95 @@
     "added_ts": 1793423684
   },
   {
+    "id": "game-2679460",
+    "appid": 2679460,
+    "name": "Metaphor: ReFantazio",
+    "developer": "ATLUS",
+    "publisher": "SEGA",
+    "installdir": "METAPHOR",
+    "launch_exes": [
+      "METAPHOR.exe",
+      "Artbook/book/metaphor_book.exe",
+      "metaphor_book.exe",
+      "Artbook/sound/metaphor_sound.exe",
+      "metaphor_sound.exe",
+      "Artbook/book35th/metaphor_book35th.exe",
+      "metaphor_book35th.exe",
+      "Artbook/sound35th/metaphor_sound35th.exe",
+      "metaphor_sound35th.exe",
+      "Artbook/guide/metaphor_guide.exe",
+      "metaphor_guide.exe"
+    ],
+    "launch_exe": "METAPHOR.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "18330018",
+    "has_metadata": true,
+    "depot_base": 2679461,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2679460/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2679460/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "18330018",
+        "branch": "public 🔥LATAM Spanish Subtitles Now Available! (Patch 1.0.13.0)",
+        "label": "public 🔥LATAM Spanish Subtitles Now Available! (Patch 1.0.13.0) - Build 18330018 (12/23/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "2679461",
+          "2924400",
+          "2924410",
+          "2924420",
+          "2924430",
+          "2924440",
+          "2924450",
+          "2924460",
+          "2924470",
+          "2999630",
+          "2999640",
+          "2999650",
+          "2999660",
+          "4128470"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796925695
+  },
+  {
     "id": "game-2688950",
     "appid": 2688950,
     "name": "Planet Coaster 2",

@@ -1,0 +1,132 @@
+{
+  "_change_number": 33679040,
+  "_missing_token": false,
+  "_sha": "9a9ce671d65479cf42c844ea54e345d457e3af51",
+  "_size": 2886,
+  "appid": "2999630",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "ATLUS",
+        "type": "developer"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_28": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1"
+    },
+    "clienticon": "e36512bbe9d36584e92f48396b79ec8a2110f1f3",
+    "clienttga": "b435430d0f6d282f1320390ac3ef2ca24295733a",
+    "controller_support": "full",
+    "gameid": "2999630",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "name": "Metaphor: ReFantazio - Digital Artbook",
+    "name_localized": {
+      "brazilian": "Metaphor: ReFantazio - Livro de ilustrações digital",
+      "english": "Metaphor: ReFantazio - Digital Artbook",
+      "french": "Metaphor: ReFantazio - Artbook",
+      "german": "Metaphor: ReFantazio - Digitales Artbook",
+      "italian": "Metaphor: ReFantazio - Digitales Artbook",
+      "japanese": "メタファー：リファンタジオ デジタル・プレミアム・アートブック",
+      "latam": "Metaphor: ReFantazio - Libro de arte digital",
+      "russian": "Metaphor: ReFantazio - Цифровой артбук",
+      "schinese": "暗喻幻想：ReFantazio 数字豪华美术画册",
+      "spanish": "Metaphor: ReFantazio - Libro de arte digital",
+      "tchinese": "暗喻幻想：ReFantazio 數位豪華美術書"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2679460",
+    "primary_genre": "3",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "depots": {
+    "2999630": {
+      "dlcappid": "2999630",
+      "manifests": {
+        "public": {
+          "download": "51358848",
+          "gid": "6631947272390119355",
+          "size": "106354864"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "20409529",
+        "timeupdated": "1761609582"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "developer": "ATLUS",
+    "dlcforappid": "2679460",
+    "homepage": "https://metaphor.atlus.com/",
+    "mustownapptopurchase": "2679460"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_change_number": 33679040,
+  "_missing_token": false,
+  "_sha": "ac4f68df2dfcc69c9483eef6101757b32ff3c1ab",
+  "_size": 1531,
+  "appid": "2999650",
+  "common": {
+    "clienticon": "2de38b7a26f0d187d0c0253c4d73c65cb9cbba26",
+    "clienttga": "471df477cd5de3096037e6fcfe0561f04fc55f6c",
+    "gameid": "2999650",
+    "name": "Atlus 35th Digital History Book",
+    "name_localized": {
+      "brazilian": "Livro de história dos 35 anos da Atlus",
+      "english": "Atlus 35th Digital History Book",
+      "french": "eBook 35e anniversaire d'Atlus",
+      "german": "Digitales Geschichtsbuch: 35 Jahre Atlus",
+      "italian": "Atlus 35th Digital History Book",
+      "japanese": "アトラスブランド35th デジタル・ヒストリーブック",
+      "latam": "Libro digital de los 35 años de historia de Atlus",
+      "russian": "Цифровая книга «35-летие Atlus»",
+      "schinese": "ATLUS品牌35周年 数字历程纪念册",
+      "spanish": "Libro digital de los 35 años de historia de Atlus",
+      "tchinese": "ATLUS品牌35th 數位歷史書"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2679460",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122"
+    },
+    "type": "DLC"
+  },
+  "depots": {
+    "2999650": {
+      "dlcappid": "2999650",
+      "manifests": {
+        "public": {
+          "download": "88711776",
+          "gid": "3182431179468315941",
+          "size": "143274018"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "20409539",
+        "timeupdated": "1761609587"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2679460",
+    "mustownapptopurchase": "2679460"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_change_number": 33679040,
+  "_missing_token": false,
+  "_sha": "56e980fa0e1e088cb7179ed58c325a1de14dd322",
+  "_size": 1623,
+  "appid": "2999640",
+  "common": {
+    "clienticon": "7cf1b13a62f238154e9092d655343bc412ab6184",
+    "clienttga": "18246d699adb762af940de22e38702362876dee1",
+    "gameid": "2999640",
+    "name": "Metaphor: ReFantazio - Digital Soundtrack",
+    "name_localized": {
+      "brazilian": "Metaphor: ReFantazio - Trilha sonora digital",
+      "english": "Metaphor: ReFantazio - Digital Soundtrack",
+      "french": "Metaphor: ReFantazio - Bande-son",
+      "german": "Metaphor: ReFantazio - Digitaler Soundtrack",
+      "italian": "Metaphor: ReFantazio - Colonna sonora digitale",
+      "japanese": "メタファー：リファンタジオ デジタル・スペシャル・サウンドトラック",
+      "latam": "Metaphor: ReFantazio - Banda sonora digital",
+      "russian": "Metaphor: ReFantazio - Цифровой саундтрек",
+      "schinese": "暗喻幻想：ReFantazio 数字特别原声集",
+      "spanish": "Metaphor: ReFantazio - Banda sonora digital",
+      "tchinese": "暗喻幻想：ReFantazio 數位特別原聲帶"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2679460",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122"
+    },
+    "type": "DLC"
+  },
+  "depots": {
+    "2999640": {
+      "dlcappid": "2999640",
+      "manifests": {
+        "public": {
+          "download": "2128271392",
+          "gid": "4284325786942293058",
+          "size": "2343653274"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "20409498",
+        "timeupdated": "1761609507"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2679460",
+    "mustownapptopurchase": "2679460"
+  }
+}

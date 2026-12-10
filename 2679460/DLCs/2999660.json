@@ -1,0 +1,61 @@
+{
+  "_change_number": 33679040,
+  "_missing_token": false,
+  "_sha": "f17c2362b2c2c229d5dc006ffcc2bb02b8c2c04d",
+  "_size": 1662,
+  "appid": "2999660",
+  "common": {
+    "clienticon": "57ae3d25895e74206be0411a32357cc7df62dc8d",
+    "clienttga": "c528c44fe4fca216899fafd2fc0e1a4257d7b609",
+    "gameid": "2999660",
+    "name": "Atlus 35th Digital All-Time Best Soundtrack",
+    "name_localized": {
+      "brazilian": "Trilha sonora dos 35 anos da Atlus",
+      "english": "Atlus 35th Digital All-Time Best Soundtrack",
+      "french": "Bande-son 35e anniversaire d'Atlus",
+      "german": "Digitaler Soundtrack: Das Beste aus 35 Jahren Atlus",
+      "italian": "Atlus 35th Digital All-Time Best Soundtrack",
+      "japanese": "アトラスブランド35th デジタル・オールタイムベスト",
+      "latam": "Las mejores bandas sonoras de los 35 años de historia de Atlus digital",
+      "russian": "Цифровой сборник «35-летие Atlus: лучший саундтрек»",
+      "schinese": "ATLUS品牌35周年 数字历年精选",
+      "spanish": "Las mejores bandas sonoras de los 35 años de historia de Atlus digital",
+      "tchinese": "ATLUS品牌35th 數位永恆精選"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2679460",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122"
+    },
+    "type": "DLC"
+  },
+  "depots": {
+    "2999660": {
+      "dlcappid": "2999660",
+      "manifests": {
+        "public": {
+          "download": "2006859328",
+          "gid": "8035136996801812744",
+          "size": "2152789342"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "20409575",
+        "timeupdated": "1761609584"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2679460",
+    "mustownapptopurchase": "2679460"
+  }
+}
