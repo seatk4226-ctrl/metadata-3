@@ -1,0 +1,149 @@
+{
+  "_change_number": 42049097,
+  "_missing_token": false,
+  "_sha": "ca08d92bf3ecfcf76959b37a6221aa9ec8a5da4b",
+  "_size": 2916,
+  "appid": "5591160",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Frontier Developments",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Frontier Developments",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_29": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_61": "1",
+      "category_62": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_74": "1",
+      "category_78": "1",
+      "category_79": "1",
+      "category_80": "1"
+    },
+    "controller_support": "full",
+    "controllertagwizard": "1",
+    "gameid": "5591160",
+    "genres": {
+      "0": "28",
+      "1": "2"
+    },
+    "header_image": {
+      "english": "63f9c3816965a1c535688f008a8d9dab2fef54fb/header.jpg"
+    },
+    "name": "Planet Coaster 2: Mechanical Marvels",
+    "noeulas": "1",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2688950",
+    "primary_genre": "28",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "ddd6116b9105791d81db2d96a58c5ff8cfd5e7b4/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1796814114",
+    "store_asset_mtime": "1796812425",
+    "store_screenshot": "aff158aa114cb3676fad447faac80380fdd0548e/ss_aff158aa114cb3676fad447faac80380fdd0548e.jpg",
+    "store_tags": {
+      "0": "599",
+      "1": "9",
+      "10": "4175",
+      "11": "3843",
+      "12": "4305",
+      "13": "4166",
+      "14": "5350",
+      "15": "1654",
+      "16": "4136",
+      "17": "3859",
+      "18": "17770",
+      "2": "3810",
+      "3": "1643",
+      "4": "4328",
+      "5": "4191",
+      "6": "4182",
+      "7": "4695",
+      "8": "5300",
+      "9": "12472"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
+      "czech": {
+        "supported": "true"
+      },
+      "dutch": {
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Frontier Developments",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2688950",
+    "homepage": "https://www.planetcoaster.com/",
+    "mustownapptopurchase": "2688950",
+    "publisher": "Frontier Developments"
+  }
+}

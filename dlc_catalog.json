@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796916099,
-  "total_games": 60,
-  "total_dlcs": 881,
+  "updated_at": 1796916645,
+  "total_games": 61,
+  "total_dlcs": 890,
   "games": {
     "1086940": [
       "2378500",
@@ -446,6 +446,17 @@
       "3654680",
       "3876160",
       "3971400"
+    ],
+    "2688950": [
+      "3091180",
+      "3091190",
+      "3337040",
+      "3902620",
+      "4129920",
+      "4492160",
+      "4961870",
+      "5362340",
+      "5591160"
     ],
     "286160": [
       "367330",
@@ -6885,6 +6896,24 @@
       "metadata_file": "1295660/DLCs/3087460.json",
       "metadata_status": "appinfo"
     },
+    "3091180": {
+      "appid": "3091180",
+      "name": "Planet Coaster 2: Bonus Ride Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3091180/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/3091180.json",
+      "metadata_status": "appinfo"
+    },
+    "3091190": {
+      "appid": "3091190",
+      "name": "Planet Coaster 2: Vintage Funfair Ride Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3091190/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/3091190.json",
+      "metadata_status": "appinfo"
+    },
     "3102930": {
       "appid": "3102930",
       "name": "EA SPORTS FC™ 24 Football Ultimate Team™ Player Item",
@@ -7060,6 +7089,15 @@
       "parent": "251570",
       "store_visible": false,
       "metadata_file": "251570/DLCs/3314750.json"
+    },
+    "3337040": {
+      "appid": "3337040",
+      "name": "Planet Coaster 2: Thrill-Seekers Ride Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3337040/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/3337040.json",
+      "metadata_status": "appinfo"
     },
     "3369860": {
       "appid": "3369860",
@@ -7502,6 +7540,15 @@
       "store_visible": false,
       "metadata_file": "2669320/DLCs/3876160.json"
     },
+    "3902620": {
+      "appid": "3902620",
+      "name": "Planet Coaster 2: Sorcery Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3902620/a35bf8702f083f7d0b9e6c5e6e4071b36845ad6e/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/3902620.json",
+      "metadata_status": "appinfo"
+    },
     "3938110": {
       "appid": "3938110",
       "name": "The Outer Worlds 2 Pet Tie-in",
@@ -7679,6 +7726,15 @@
       "store_visible": false,
       "metadata_file": "1272080/DLCs/4129170.json"
     },
+    "4129920": {
+      "appid": "4129920",
+      "name": "Planet Coaster 2: Toybox Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4129920/cdc5aa2adbb0d52d7572a1caf3f071569d1744be/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/4129920.json",
+      "metadata_status": "appinfo"
+    },
     "4145090": {
       "appid": "4145090",
       "name": "AppID 4145090",
@@ -7788,6 +7844,15 @@
       "parent": "1984270",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "4492160": {
+      "appid": "4492160",
+      "name": "Planet Coaster 2: Parades Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4492160/4193c5a62cc53f43d3b40e7371ce2de3c68614e8/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/4492160.json",
+      "metadata_status": "appinfo"
     },
     "4533420": {
       "appid": "4533420",
@@ -8038,6 +8103,15 @@
       "store_visible": false,
       "metadata_file": "2567870/DLCs/4948760.json"
     },
+    "4961870": {
+      "appid": "4961870",
+      "name": "Planet Coaster 2: Silver Screen Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4961870/e92a10604456565a19f1ef734b460be7625aaef3/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/4961870.json",
+      "metadata_status": "appinfo"
+    },
     "5027470": {
       "appid": "5027470",
       "name": "E-Day Premium Edition Upgrade",
@@ -8182,6 +8256,15 @@
       "metadata_file": "2661300/DLCs/5248770.json",
       "metadata_status": "appinfo"
     },
+    "5362340": {
+      "appid": "5362340",
+      "name": "Planet Coaster 2: Spooktacular Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5362340/e28b1315a74e6dc38f4b00a5e090df1bb8327de5/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/5362340.json",
+      "metadata_status": "appinfo"
+    },
     "5367280": {
       "appid": "5367280",
       "name": "PAYDAY 3: Guns Blazin' Crimebond",
@@ -8213,6 +8296,15 @@
       "parent": "251570",
       "store_visible": false,
       "metadata_file": "251570/DLCs/5404020.json"
+    },
+    "5591160": {
+      "appid": "5591160",
+      "name": "Planet Coaster 2: Mechanical Marvels",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5591160/63f9c3816965a1c535688f008a8d9dab2fef54fb/header.jpg",
+      "parent": "2688950",
+      "store_visible": false,
+      "metadata_file": "2688950/DLCs/5591160.json",
+      "metadata_status": "appinfo"
     }
   },
   "coverage": {
@@ -8318,6 +8410,14 @@
       "full_appinfo": 15,
       "steam_store": 0,
       "parent_appinfo": 7,
+      "missing_files": []
+    },
+    "2688950": {
+      "discovered": 9,
+      "stored": 9,
+      "full_appinfo": 9,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }

@@ -6783,6 +6783,97 @@
     "added_ts": 1793423684
   },
   {
+    "id": "game-2688950",
+    "appid": 2688950,
+    "name": "Planet Coaster 2",
+    "developer": "Frontier Developments",
+    "publisher": "Frontier Developments",
+    "installdir": "Planet Coaster 2",
+    "launch_exes": [
+      "Newton.release.exe",
+      "Newton.profile.exe",
+      "PlanetCoaster2.exe"
+    ],
+    "launch_exe": "Newton.release.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27206831",
+    "has_metadata": true,
+    "depot_base": 2688951,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2688950/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2688950/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27206831",
+        "branch": "public Planet Coaster 2: Mechanical Marvels Ride Pack - OUT NOW!",
+        "label": "public Planet Coaster 2: Mechanical Marvels Ride Pack - OUT NOW! - Build 27206831 (12/07/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2688951"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "23985995",
+        "branch": "public Planet Coaster 2 | Update 9 Hotfix 14",
+        "label": "public Planet Coaster 2 | Update 9 Hotfix 14 - Build 23985995 (06/30/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2688951"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796916637
+  },
+  {
     "id": "game-2774380",
     "appid": 2774380,
     "name": "Hospital 666",
