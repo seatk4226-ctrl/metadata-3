@@ -7905,7 +7905,7 @@
     ],
     "launch_exe": "FFRS.exe",
     "launch_exe_after_fix": "",
-    "build_id": "24250053",
+    "build_id": "27109489",
     "has_metadata": true,
     "depot_base": 3259781,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3259780/21d8a7c692803448c79426fc88910d8658a058a8/library_capsule.jpg",
@@ -7915,11 +7915,33 @@
     ],
     "versions": [
       {
-        "id": "24250053",
-        "branch": "public",
-        "label": "Public - Build 24250053 (07/17/2026)",
+        "id": "27109489",
+        "branch": "public Notice of FINAL FANTASY RESONANCE Updates",
+        "label": "public Notice of FINAL FANTASY RESONANCE Updates - Build 27109489 (12/03/2026)",
         "is_ready": true,
         "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3259781"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "24250053",
+        "branch": "public FINAL FANTASY RESONANCE IS OUT NOW!",
+        "label": "public FINAL FANTASY RESONANCE IS OUT NOW! - Build 24250053 (07/17/2026)",
+        "is_ready": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "228990",

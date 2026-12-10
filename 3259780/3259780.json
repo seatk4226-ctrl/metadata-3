@@ -2,8 +2,31 @@
   "_lastChecked": 1792689550,
   "_history": [
     {
+      "buildId": "27109489",
+      "branch": "public Notice of FINAL FANTASY RESONANCE Updates",
+      "timeUpdated": 1796283844,
+      "firstSeen": 1796914298,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "3259781": {
+          "gid": "6469733502837574012",
+          "size": 14489462826,
+          "download": 14009318976
+        }
+      }
+    },
+    {
       "buildId": "24250053",
-      "branch": "public",
+      "branch": "public FINAL FANTASY RESONANCE IS OUT NOW!",
       "timeUpdated": 1784247974,
       "firstSeen": 1792689654,
       "manifests": {
