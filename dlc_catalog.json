@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796914942,
-  "total_games": 59,
-  "total_dlcs": 859,
+  "updated_at": 1796916099,
+  "total_games": 60,
+  "total_dlcs": 881,
   "games": {
     "1086940": [
       "2378500",
@@ -781,6 +781,30 @@
     "489830": [
       "598120",
       "1746860"
+    ],
+    "493340": [
+      "520710",
+      "540750",
+      "540751",
+      "540752",
+      "540760",
+      "553770",
+      "553771",
+      "611400",
+      "611420",
+      "611421",
+      "710490",
+      "710500",
+      "710530",
+      "768830",
+      "821090",
+      "891230",
+      "953660",
+      "995780",
+      "1061350",
+      "1092880",
+      "1094160",
+      "2171430"
     ],
     "582010": [
       "601100",
@@ -2619,6 +2643,15 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "520710": {
+      "appid": "520710",
+      "name": "Planet Coaster: Thrillseeker Edition",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/520710/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/520710.json",
+      "metadata_status": "appinfo"
+    },
     "525000": {
       "appid": "525000",
       "name": "Watch_Dogs 2 -T-Bone Pack",
@@ -2770,6 +2803,60 @@
       "parent": "447040",
       "store_visible": false,
       "metadata_file": "447040/DLCs/525037.json"
+    },
+    "540750": {
+      "appid": "540750",
+      "name": "AppID 540750",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/540750.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "540751": {
+      "appid": "540751",
+      "name": "AppID 540751",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/540751.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "540752": {
+      "appid": "540752",
+      "name": "AppID 540752",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/540752.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "540760": {
+      "appid": "540760",
+      "name": "AppID 540760",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/540760.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "553770": {
+      "appid": "553770",
+      "name": "AppID 553770",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/553770.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "553771": {
+      "appid": "553771",
+      "name": "AppID 553771",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/553771.json",
+      "metadata_status": "parent_appinfo"
     },
     "555240": {
       "appid": "555240",
@@ -3293,6 +3380,33 @@
       "store_visible": false,
       "metadata_file": "286160/DLCs/610709.json"
     },
+    "611400": {
+      "appid": "611400",
+      "name": "Planet Coaster - The Munsters® Munster Koach Construction Kit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/611400/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/611400.json",
+      "metadata_status": "appinfo"
+    },
+    "611420": {
+      "appid": "611420",
+      "name": "Planet Coaster - Knight Rider™ K.I.T.T. Construction Kit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/611420/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/611420.json",
+      "metadata_status": "appinfo"
+    },
+    "611421": {
+      "appid": "611421",
+      "name": "Planet Coaster - Back to the Future™ Time Machine Construction Kit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/611421/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/611421.json",
+      "metadata_status": "appinfo"
+    },
     "623780": {
       "appid": "623780",
       "name": "AppID 623780",
@@ -3452,6 +3566,33 @@
       "parent": "582160",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "710490": {
+      "appid": "710490",
+      "name": "Planet Coaster - Spooky Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/710490/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/710490.json",
+      "metadata_status": "appinfo"
+    },
+    "710500": {
+      "appid": "710500",
+      "name": "Planet Coaster - FX17 Digital Goodies",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/710500.json",
+      "metadata_status": "appinfo"
+    },
+    "710530": {
+      "appid": "710530",
+      "name": "Planet Coaster - FX17 Digital Goodies (Founder Level)",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/710530.json",
+      "metadata_status": "appinfo"
     },
     "722300": {
       "appid": "722300",
@@ -3894,6 +4035,15 @@
       "store_visible": false,
       "metadata_file": "582010/DLCs/763699.json"
     },
+    "768830": {
+      "appid": "768830",
+      "name": "Planet Coaster - Adventure Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/768830/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/768830.json",
+      "metadata_status": "appinfo"
+    },
     "770970": {
       "appid": "770970",
       "name": "Monster Hunter: World - The Handler's Astera 3 Star Chef Coat",
@@ -3982,6 +4132,15 @@
       "parent": "440900",
       "store_visible": false,
       "metadata_file": "440900/DLCs/788220.json",
+      "metadata_status": "appinfo"
+    },
+    "821090": {
+      "appid": "821090",
+      "name": "Planet Coaster - Studios Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/821090/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/821090.json",
       "metadata_status": "appinfo"
     },
     "832700": {
@@ -4111,6 +4270,15 @@
       "parent": "440900",
       "store_visible": false,
       "metadata_file": "440900/DLCs/887120.json",
+      "metadata_status": "appinfo"
+    },
+    "891230": {
+      "appid": "891230",
+      "name": "Planet Coaster - Vintage Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/891230/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/891230.json",
       "metadata_status": "appinfo"
     },
     "891730": {
@@ -4274,6 +4442,15 @@
       "store_visible": false,
       "metadata_file": "945360/DLCs/946430.json"
     },
+    "953660": {
+      "appid": "953660",
+      "name": "Planet Coaster - World's Fair Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/953660/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/953660.json",
+      "metadata_status": "appinfo"
+    },
     "960781": {
       "appid": "960781",
       "name": "Monster Hunter: World - High Resolution Texture Pack",
@@ -4363,6 +4540,15 @@
       "store_visible": false,
       "metadata_file": "582010/DLCs/974302.json"
     },
+    "995780": {
+      "appid": "995780",
+      "name": "Planet Coaster - Magnificent Rides Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/995780/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/995780.json",
+      "metadata_status": "appinfo"
+    },
     "996720": {
       "appid": "996720",
       "name": "Monster Hunter: World - Gesture: Pop Star Dance",
@@ -4402,6 +4588,15 @@
       "parent": "440900",
       "store_visible": false,
       "metadata_file": "440900/DLCs/1040930.json",
+      "metadata_status": "appinfo"
+    },
+    "1061350": {
+      "appid": "1061350",
+      "name": "Planet Coaster - Classic Rides Collection",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1061350/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/1061350.json",
       "metadata_status": "appinfo"
     },
     "1066190": {
@@ -4461,6 +4656,24 @@
       "parent": "440900",
       "store_visible": false,
       "metadata_file": "440900/DLCs/1076150.json",
+      "metadata_status": "appinfo"
+    },
+    "1092880": {
+      "appid": "1092880",
+      "name": "Planet Coaster: Ghostbusters™",
+      "image": "",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/1092880.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1094160": {
+      "appid": "1094160",
+      "name": "Planet Coaster - Quick Draw Interactive Shooting Ride",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1094160/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/1094160.json",
       "metadata_status": "appinfo"
     },
     "1100740": {
@@ -5372,6 +5585,15 @@
       "parent": "2000950",
       "store_visible": false,
       "metadata_file": "2000950/DLCs/2117483.json"
+    },
+    "2171430": {
+      "appid": "2171430",
+      "name": "Planet Coaster: Subscription Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2171430/header.jpg",
+      "parent": "493340",
+      "store_visible": false,
+      "metadata_file": "493340/DLCs/2171430.json",
+      "metadata_status": "appinfo"
     },
     "2195260": {
       "appid": "2195260",
@@ -8088,6 +8310,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 2,
+      "missing_files": []
+    },
+    "493340": {
+      "discovered": 22,
+      "stored": 22,
+      "full_appinfo": 15,
+      "steam_store": 0,
+      "parent_appinfo": 7,
       "missing_files": []
     }
   }

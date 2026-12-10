@@ -12385,6 +12385,81 @@
     "added_ts": 1796579883
   },
   {
+    "id": "game-493340",
+    "appid": 493340,
+    "name": "Planet Coaster",
+    "developer": "Frontier Developments",
+    "publisher": "Frontier Developments",
+    "installdir": "Planet Coaster",
+    "launch_exes": [
+      "CPT.release.exe",
+      "CPT.profile.exe",
+      "PlanetCoaster.exe",
+      "PlanetCoaster.profile.exe",
+      "Planet Coaster.app",
+      "CPTConsole.profile.exe"
+    ],
+    "launch_exe": "CPT.release.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "14428432",
+    "has_metadata": true,
+    "depot_base": 493341,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/493340/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/493340/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "14428432",
+        "branch": "public",
+        "label": "Public - Build 14428432 (05/10/2024)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228986",
+          "228990",
+          "493341",
+          "493359",
+          "553770",
+          "553771"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796916079
+  },
+  {
     "id": "game-4968640",
     "appid": 4968640,
     "name": "Japanese Ramen Simulator",

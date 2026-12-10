@@ -1,0 +1,25 @@
+{
+  "appid": "553771",
+  "parent": "493340",
+  "name": "",
+  "parent_depots": {
+    "553771": {
+      "config": {
+        "language": ""
+      },
+      "dlcappid": "553771",
+      "manifests": {
+        "public": {
+          "download": "30930624",
+          "gid": "2666834127152107450",
+          "size": "33457179"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "493340/493340.json"
+  }
+}
