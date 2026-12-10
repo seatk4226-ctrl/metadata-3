@@ -1,0 +1,22 @@
+{
+  "_change_number": 30680155,
+  "_missing_token": false,
+  "_sha": "c70169b1421a011b5c166a79d619e72cf9e9523c",
+  "_size": 371,
+  "appid": "3818860",
+  "common": {
+    "gameid": "3818860",
+    "name": "Dying Light 2: Stay Human - 2300 DLP For Summer Edition",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "534380",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "534380",
+    "mustownapptopurchase": "534380"
+  }
+}

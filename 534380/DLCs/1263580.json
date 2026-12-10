@@ -1,0 +1,26 @@
+{
+  "appid": "1263580",
+  "parent": "534380",
+  "name": "",
+  "parent_depots": {
+    "534386": {
+      "config": {
+        "osarch": "64",
+        "oslist": "windows"
+      },
+      "dlcappid": "1263580",
+      "manifests": {
+        "public": {
+          "download": "48",
+          "gid": "1344544806272816313",
+          "size": "1"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "534380/534380.json"
+  }
+}

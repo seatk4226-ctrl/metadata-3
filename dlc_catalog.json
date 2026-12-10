@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796926877,
-  "total_games": 64,
-  "total_dlcs": 940,
+  "updated_at": 1796927829,
+  "total_games": 65,
+  "total_dlcs": 974,
   "games": {
     "1086940": [
       "2378500",
@@ -872,6 +872,42 @@
       "1092880",
       "1094160",
       "2171430"
+    ],
+    "534380": [
+      "1537620",
+      "1537621",
+      "1537622",
+      "1537623",
+      "1537624",
+      "1864100",
+      "1864200",
+      "1864230",
+      "1864240",
+      "1864250",
+      "1864260",
+      "1888510",
+      "1937530",
+      "1937531",
+      "2108090",
+      "2156750",
+      "2210190",
+      "2217480",
+      "2269810",
+      "2269820",
+      "2330980",
+      "2370460",
+      "2370480",
+      "2370700",
+      "2370710",
+      "2400900",
+      "2456710",
+      "3453200",
+      "3818860",
+      "3833090",
+      "4612850",
+      "5247940",
+      "1537625",
+      "1263580"
     ],
     "582010": [
       "601100",
@@ -5286,6 +5322,15 @@
       "store_visible": false,
       "metadata_file": "1235140/DLCs/1261270.json"
     },
+    "1263580": {
+      "appid": "1263580",
+      "name": "AppID 1263580",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1263580.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1265640": {
       "appid": "1265640",
       "name": "Conan Exiles Enhanced - Architects of Argos Pack",
@@ -5629,6 +5674,60 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "1537620": {
+      "appid": "1537620",
+      "name": "Dying Light 2 - Deluxe Pack",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1537620.json",
+      "metadata_status": "appinfo"
+    },
+    "1537621": {
+      "appid": "1537621",
+      "name": "Dying Light 2 - Ultimate pack",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1537621.json",
+      "metadata_status": "appinfo"
+    },
+    "1537622": {
+      "appid": "1537622",
+      "name": "Dying Light 2 - Artbook",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1537622/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1537622.json",
+      "metadata_status": "appinfo"
+    },
+    "1537623": {
+      "appid": "1537623",
+      "name": "Dying Light 2 - Pre-order pack",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1537623.json",
+      "metadata_status": "appinfo"
+    },
+    "1537624": {
+      "appid": "1537624",
+      "name": "Dying Light 2 Stay Human: Bloody Ties",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1537624/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1537624.json",
+      "metadata_status": "appinfo"
+    },
+    "1537625": {
+      "appid": "1537625",
+      "name": "AppID 1537625",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1537625.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1565100": {
       "appid": "1565100",
       "name": "AppID 1565100",
@@ -5832,6 +5931,60 @@
       "store_visible": false,
       "metadata_file": "1721470/DLCs/1817490.json"
     },
+    "1864100": {
+      "appid": "1864100",
+      "name": "Dying Light 2 - Peacekeeper 01",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1864100/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1864100.json",
+      "metadata_status": "appinfo"
+    },
+    "1864200": {
+      "appid": "1864200",
+      "name": "Dying Light 2 - Peacekeeper 02",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1864200/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1864200.json",
+      "metadata_status": "appinfo"
+    },
+    "1864230": {
+      "appid": "1864230",
+      "name": "Dying Light 2 - Peacekeeper 03",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1864230/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1864230.json",
+      "metadata_status": "appinfo"
+    },
+    "1864240": {
+      "appid": "1864240",
+      "name": "Dying Light 2 - Survivor 01",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1864240/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1864240.json",
+      "metadata_status": "appinfo"
+    },
+    "1864250": {
+      "appid": "1864250",
+      "name": "Dying Light 2 - Survivor 02",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1864250/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1864250.json",
+      "metadata_status": "appinfo"
+    },
+    "1864260": {
+      "appid": "1864260",
+      "name": "Dying Light 2 - Survivor 03",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1864260/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1864260.json",
+      "metadata_status": "appinfo"
+    },
     "1881100": {
       "appid": "1881100",
       "name": "Anno 1800 - Seasonal Decorations Pack",
@@ -5847,6 +6000,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": ""
+    },
+    "1888510": {
+      "appid": "1888510",
+      "name": "Dying Light 2 - Soundtrack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888510/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1888510.json",
+      "metadata_status": "appinfo"
     },
     "1933240": {
       "appid": "1933240",
@@ -5896,6 +6058,24 @@
       "store_visible": false,
       "metadata_file": "916440/DLCs/1933245.json"
     },
+    "1937530": {
+      "appid": "1937530",
+      "name": "Dying Light 2 - Deluxe Upgrade",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1937530.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1937531": {
+      "appid": "1937531",
+      "name": "Dying Light 2 - Ultimate Upgrade",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/1937531.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1966630": {
       "appid": "1966630",
       "name": "DEVOUR: Supporter Edition",
@@ -5936,6 +6116,15 @@
       "store_visible": false,
       "metadata_file": "916440/DLCs/2074411.json"
     },
+    "2108090": {
+      "appid": "2108090",
+      "name": "AppID 2108090",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2108090.json",
+      "metadata_status": "parent_appinfo"
+    },
     "2117480": {
       "appid": "2117480",
       "name": "Call of Duty®: Modern Warfare® - Campaign",
@@ -5967,6 +6156,15 @@
       "parent": "2000950",
       "store_visible": false,
       "metadata_file": "2000950/DLCs/2117483.json"
+    },
+    "2156750": {
+      "appid": "2156750",
+      "name": "Dying Light 2 - Dying Laugh Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2156750/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2156750.json",
+      "metadata_status": "appinfo"
     },
     "2171430": {
       "appid": "2171430",
@@ -6008,6 +6206,15 @@
       "parent": "2208920",
       "store_visible": false,
       "metadata_file": "2208920/DLCs/2210142.json"
+    },
+    "2210190": {
+      "appid": "2210190",
+      "name": "Dying Light 2 - Nutcracker Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2210190/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2210190.json",
+      "metadata_status": "appinfo"
     },
     "2210540": {
       "appid": "2210540",
@@ -6137,6 +6344,15 @@
       "store_visible": false,
       "metadata_file": "2208920/DLCs/2216804.json"
     },
+    "2217480": {
+      "appid": "2217480",
+      "name": "Dying Light 2 - Developer Tools",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2217480/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2217480.json",
+      "metadata_status": "appinfo"
+    },
     "2222640": {
       "appid": "2222640",
       "name": "Anno 1800 – New World Rising Pack",
@@ -6217,6 +6433,24 @@
       "store_visible": false,
       "metadata_file": "2208920/DLCs/2253270.json"
     },
+    "2269810": {
+      "appid": "2269810",
+      "name": "Dying Light 2 - Rais Skin Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2269810/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2269810.json",
+      "metadata_status": "appinfo"
+    },
+    "2269820": {
+      "appid": "2269820",
+      "name": "Dying Light 2 - Brecken Skin Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2269820/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2269820.json",
+      "metadata_status": "appinfo"
+    },
     "2277980": {
       "appid": "2277980",
       "name": "Anno 1800 – Dragon Garden Pack",
@@ -6280,6 +6514,15 @@
       "parent": "1304930",
       "store_visible": false,
       "metadata_file": "1304930/DLCs/2328320.json",
+      "metadata_status": "appinfo"
+    },
+    "2330980": {
+      "appid": "2330980",
+      "name": "Dying Light 2 - Chicken Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2330980/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2330980.json",
       "metadata_status": "appinfo"
     },
     "2342040": {
@@ -6451,6 +6694,42 @@
       "store_visible": false,
       "metadata_file": "2369390/DLCs/2369533.json"
     },
+    "2370460": {
+      "appid": "2370460",
+      "name": "Dying Light 2 - Rahim Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2370460/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2370460.json",
+      "metadata_status": "appinfo"
+    },
+    "2370480": {
+      "appid": "2370480",
+      "name": "Dying Light 2 - Gunslinger Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2370480/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2370480.json",
+      "metadata_status": "appinfo"
+    },
+    "2370700": {
+      "appid": "2370700",
+      "name": "Dying Light 2 - Post-apo Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2370700/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2370700.json",
+      "metadata_status": "appinfo"
+    },
+    "2370710": {
+      "appid": "2370710",
+      "name": "Dying Light 2 - Nightrunner Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2370710/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2370710.json",
+      "metadata_status": "appinfo"
+    },
     "2378500": {
       "appid": "2378500",
       "name": "Digital Deluxe Edition DLC",
@@ -6498,6 +6777,15 @@
       "parent": "2195250",
       "store_visible": false,
       "metadata_file": "2195250/DLCs/2380513.json"
+    },
+    "2400900": {
+      "appid": "2400900",
+      "name": "Dying Light 2 Stay Human: The Walking Dead Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2400900/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2400900.json",
+      "metadata_status": "appinfo"
     },
     "2400950": {
       "appid": "2400950",
@@ -6618,6 +6906,15 @@
       "parent": "1272080",
       "store_visible": false,
       "metadata_file": "1272080/DLCs/2450711.json"
+    },
+    "2456710": {
+      "appid": "2456710",
+      "name": "Dying Light 2 - Hakon Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2456710/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/2456710.json",
+      "metadata_status": "appinfo"
     },
     "2473420": {
       "appid": "2473420",
@@ -7672,6 +7969,15 @@
       "store_visible": false,
       "metadata_file": "1272080/DLCs/3450550.json"
     },
+    "3453200": {
+      "appid": "3453200",
+      "name": "Dying Light 2 Stay Human: G.R.E. Hazmat Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3453200/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/3453200.json",
+      "metadata_status": "appinfo"
+    },
     "3486400": {
       "appid": "3486400",
       "name": "The Marauder Armor Set",
@@ -8019,6 +8325,24 @@
       "parent": "1304930",
       "store_visible": false,
       "metadata_file": "1304930/DLCs/3805270.json",
+      "metadata_status": "appinfo"
+    },
+    "3818860": {
+      "appid": "3818860",
+      "name": "Dying Light 2: Stay Human - 2300 DLP For Summer Edition",
+      "image": "",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/3818860.json",
+      "metadata_status": "appinfo"
+    },
+    "3833090": {
+      "appid": "3833090",
+      "name": "Dying Light 2 - 1500 DLP One-off Offer",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3833090/678debef0ccee8d9332a2b7c1d6653e7c4048dfd/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/3833090.json",
       "metadata_status": "appinfo"
     },
     "3854260": {
@@ -8383,6 +8707,15 @@
       "parent": "1778820",
       "store_visible": false,
       "metadata_file": "1778820/DLCs/4536140.json"
+    },
+    "4612850": {
+      "appid": "4612850",
+      "name": "Dying Light 2 Stay Human - Welcome Offer: Essential Starter Kit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4612850/0c2fde1a7f12f48546cc500a936a2c89d2b0b6ed/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/4612850.json",
+      "metadata_status": "appinfo"
     },
     "4632450": {
       "appid": "4632450",
@@ -8761,6 +9094,15 @@
       "store_visible": false,
       "metadata_file": "251570/DLCs/5239930.json"
     },
+    "5247940": {
+      "appid": "5247940",
+      "name": "Immerse Gamepack Dying Light 2",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5247940/d188aa0bd4a52771dc865fdd3340b1603c37e8af/header.jpg",
+      "parent": "534380",
+      "store_visible": false,
+      "metadata_file": "534380/DLCs/5247940.json",
+      "metadata_status": "appinfo"
+    },
     "5248770": {
       "appid": "5248770",
       "name": "Grounded 2 - Cereal Promotional Pack",
@@ -8964,6 +9306,14 @@
       "full_appinfo": 8,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "534380": {
+      "discovered": 34,
+      "stored": 34,
+      "full_appinfo": 29,
+      "steam_store": 0,
+      "parent_appinfo": 5,
       "missing_files": []
     }
   }
