@@ -1,0 +1,552 @@
+{
+  "_lastChecked": 1796914652,
+  "_history": [
+    {
+      "buildId": "27129374",
+      "branch": "public",
+      "timeUpdated": 1796339311,
+      "firstSeen": 1796914709,
+      "manifests": {
+        "228985": {
+          "gid": "3966345552745568756",
+          "size": 13699237,
+          "download": 13244128
+        },
+        "228986": {
+          "gid": "8782296191957114623",
+          "size": 29759921,
+          "download": 23045488
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "1237951": {
+          "gid": "8574480168124566044",
+          "size": 96583974144,
+          "download": 89438366992
+        },
+        "1237952": {
+          "gid": "1722294769151404736",
+          "size": 106998,
+          "download": 25520
+        },
+        "1237953": {
+          "gid": "6464199364302064631",
+          "size": 119344,
+          "download": 28144
+        },
+        "1237954": {
+          "gid": "6989676088638187855",
+          "size": 108152,
+          "download": 25312
+        },
+        "1237955": {
+          "gid": "2677094108683072487",
+          "size": 126259,
+          "download": 28624
+        },
+        "1237956": {
+          "gid": "4749700213131291521",
+          "size": 113684,
+          "download": 26864
+        },
+        "1237957": {
+          "gid": "4355145754813428335",
+          "size": 185077,
+          "download": 31504
+        },
+        "1237958": {
+          "gid": "2431032299114435208",
+          "size": 117103,
+          "download": 29296
+        },
+        "1237959": {
+          "gid": "3124653636899712915",
+          "size": 202592,
+          "download": 31536
+        },
+        "1237961": {
+          "gid": "4172848536220310244",
+          "size": 165958,
+          "download": 29248
+        },
+        "1237962": {
+          "gid": "8556696570231153832",
+          "size": 111553,
+          "download": 26960
+        },
+        "1237963": {
+          "gid": "324630520611945010",
+          "size": 121748,
+          "download": 28256
+        },
+        "3340991": {
+          "gid": "477702137572216299",
+          "size": 270091527,
+          "download": 269782464
+        }
+      }
+    }
+  ],
+  "_change_number": 42006184,
+  "_missing_token": false,
+  "_sha": "eb037d1c75eeaafe662f0d595a4a2e4273b72682",
+  "_size": 8632,
+  "appid": "1237950",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "DICE",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "Star Wars",
+        "type": "franchise"
+      },
+      "3": {
+        "name": "EA Play ",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_29": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1"
+    },
+    "clienticon": "456050bf1cd070bf0d3ed11902837294ce1fe733",
+    "clienttga": "6923c59d9e8a532273cacf3c474192c463206c6a",
+    "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "eulas": {
+      "0": {
+        "id": "1237950_eula_0",
+        "name": "Star Wars Battlefront 2 EULA",
+        "url": "https://store.steampowered.com//eula/1237950_eula_0",
+        "version": "1"
+      }
+    },
+    "exfgls": "1",
+    "gameid": "1237950",
+    "genres": {
+      "0": "1",
+      "1": "25"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "icon": "dbdd20f60579c3695427801a7b8d9844cf3e428b",
+    "languages": {
+      "brazilian": "1",
+      "english": "1",
+      "french": "1",
+      "german": "1",
+      "italian": "1",
+      "japanese": "1",
+      "latam": "1",
+      "polish": "1",
+      "russian": "1",
+      "spanish": "1",
+      "tchinese": "1"
+    },
+    "library_assets": {
+      "library_capsule": "en",
+      "library_hero": "en",
+      "library_logo": "en",
+      "logo_position": {
+        "height_pct": "50",
+        "pinned_position": "BottomLeft",
+        "width_pct": "50"
+      }
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "library_600x900.jpg"
+        },
+        "image2x": {
+          "english": "library_600x900_2x.jpg"
+        }
+      },
+      "library_hero": {
+        "image": {
+          "english": "library_hero.jpg"
+        },
+        "image2x": {
+          "english": "library_hero_2x.jpg"
+        }
+      },
+      "library_logo": {
+        "image": {
+          "english": "logo.png"
+        },
+        "image2x": {
+          "english": "logo_2x.png"
+        },
+        "logo_position": {
+          "height_pct": "50",
+          "pinned_position": "BottomLeft",
+          "width_pct": "50"
+        }
+      }
+    },
+    "logo": "7c59dfdc0c8b54ea79288113cfa022381d316697",
+    "logo_small": "7c59dfdc0c8b54ea79288113cfa022381d316697_thumb",
+    "mastersubs_granting_app": "1289670",
+    "name": "STAR WARS™ Battlefront™ II",
+    "name_localized": {
+      "japanese": "STAR WARS™ バトルフロント™ II",
+      "schinese": "《STAR WARS™ 前线™ II",
+      "tchinese": "《星球大戰：戰場前線™ II》"
+    },
+    "original_release_date": "1510819200",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "88",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "1",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "1",
+        "recommended_runtime": "proton-experimental",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "1",
+        "requires_internet_for_singleplayer": "1",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "1",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "gamepad"
+      },
+      "steam_machine_compatibility": "1",
+      "steam_machine_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamMachine_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "steamos_compatibility": "1",
+      "steamos_tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamOS_TestResult_SteamOSDoesNotSupport"
+        }
+      },
+      "test_timestamp": "1674086400",
+      "tested_build_id": "9912346",
+      "tests": {
+        "0": {
+          "display": "2",
+          "token": "#SteamDeckVerified_TestResult_SteamOSDoesNotSupport"
+        }
+      }
+    },
+    "steam_release_date": "1591887660",
+    "store_asset_mtime": "1750796083",
+    "store_tags": {
+      "0": "3859",
+      "1": "1774",
+      "10": "3843",
+      "11": "11104",
+      "12": "3839",
+      "13": "1697",
+      "14": "7481",
+      "15": "1775",
+      "16": "21",
+      "17": "1673",
+      "18": "1708",
+      "19": "4747",
+      "2": "4182",
+      "3": "1755",
+      "4": "3814",
+      "5": "3942",
+      "6": "19",
+      "7": "1663",
+      "8": "1685",
+      "9": "3993"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      }
+    },
+    "type": "Game"
+  },
+  "config": {
+    "installdir": "STAR WARS Battlefront II",
+    "launch": {
+      "0": {
+        "executable": "steam2ea://launchgame/1237950?platform=steam&theme=swbfii"
+      }
+    }
+  },
+  "depots": {
+    "1237951": {
+      "manifests": {
+        "public": {
+          "download": "89438366992",
+          "gid": "8574480168124566044",
+          "size": "96583974144"
+        }
+      }
+    },
+    "1237952": {
+      "config": {
+        "language": "english"
+      },
+      "manifests": {
+        "public": {
+          "download": "25520",
+          "gid": "1722294769151404736",
+          "size": "106998"
+        }
+      }
+    },
+    "1237953": {
+      "config": {
+        "language": "french"
+      },
+      "manifests": {
+        "public": {
+          "download": "28144",
+          "gid": "6464199364302064631",
+          "size": "119344"
+        }
+      }
+    },
+    "1237954": {
+      "config": {
+        "language": "german"
+      },
+      "manifests": {
+        "public": {
+          "download": "25312",
+          "gid": "6989676088638187855",
+          "size": "108152"
+        }
+      }
+    },
+    "1237955": {
+      "config": {
+        "language": "spanish"
+      },
+      "manifests": {
+        "public": {
+          "download": "28624",
+          "gid": "2677094108683072487",
+          "size": "126259"
+        }
+      }
+    },
+    "1237956": {
+      "config": {
+        "language": "italian"
+      },
+      "manifests": {
+        "public": {
+          "download": "26864",
+          "gid": "4749700213131291521",
+          "size": "113684"
+        }
+      }
+    },
+    "1237957": {
+      "config": {
+        "language": "russian"
+      },
+      "manifests": {
+        "public": {
+          "download": "31504",
+          "gid": "4355145754813428335",
+          "size": "185077"
+        }
+      }
+    },
+    "1237958": {
+      "config": {
+        "language": "polish"
+      },
+      "manifests": {
+        "public": {
+          "download": "29296",
+          "gid": "2431032299114435208",
+          "size": "117103"
+        }
+      }
+    },
+    "1237959": {
+      "config": {
+        "language": "japanese"
+      },
+      "manifests": {
+        "public": {
+          "download": "31536",
+          "gid": "3124653636899712915",
+          "size": "202592"
+        }
+      }
+    },
+    "1237961": {
+      "config": {
+        "language": "tchinese"
+      },
+      "manifests": {
+        "public": {
+          "download": "29248",
+          "gid": "4172848536220310244",
+          "size": "165958"
+        }
+      }
+    },
+    "1237962": {
+      "config": {
+        "language": "brazilian"
+      },
+      "manifests": {
+        "public": {
+          "download": "26960",
+          "gid": "8556696570231153832",
+          "size": "111553"
+        }
+      }
+    },
+    "1237963": {
+      "config": {
+        "language": "latam"
+      },
+      "manifests": {
+        "public": {
+          "download": "28256",
+          "gid": "324630520611945010",
+          "size": "121748"
+        }
+      }
+    },
+    "228985": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "13244128",
+          "gid": "3966345552745568756",
+          "size": "13699237"
+        }
+      }
+    },
+    "228986": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "23045488",
+          "gid": "8782296191957114623",
+          "size": "29759921"
+        }
+      }
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
+    },
+    "3340991": {
+      "depotfromapp": "3340990",
+      "manifests": {
+        "public": {
+          "download": "269782464",
+          "gid": "477702137572216299",
+          "size": "270091527"
+        }
+      }
+    },
+    "baselanguages": "english,german,french,italian,spanish,tchinese,russian,japanese,polish,brazilian,latam",
+    "branches": {
+      "public": {
+        "buildid": "27129374",
+        "timebuildupdated": "1796339318",
+        "timeupdated": "1796810357"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "aliases": "SWBF",
+    "developer": "DICE",
+    "homepage": "https://www.ea.com/games/starwars/battlefront/star-wars-battlefront-2",
+    "listofdlc": "1237960,1253170",
+    "publisher": "Electronic Arts"
+  }
+}

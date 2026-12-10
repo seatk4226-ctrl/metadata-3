@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796914344,
-  "total_games": 58,
-  "total_dlcs": 857,
+  "updated_at": 1796914942,
+  "total_games": 59,
+  "total_dlcs": 859,
   "games": {
     "1086940": [
       "2378500",
@@ -26,6 +26,10 @@
       "1289192",
       "1289211",
       "1289234"
+    ],
+    "1237950": [
+      "1237960",
+      "1253170"
     ],
     "1238840": [
       "1238850",
@@ -4615,6 +4619,15 @@
       "store_visible": false,
       "metadata_file": "916440/DLCs/1210041.json"
     },
+    "1237960": {
+      "appid": "1237960",
+      "name": "AppID 1237960",
+      "image": "",
+      "parent": "1237950",
+      "store_visible": false,
+      "metadata_file": "1237950/DLCs/1237960.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1238850": {
       "appid": "1238850",
       "name": "Battlefield™ 1 Premium Pass",
@@ -4664,6 +4677,15 @@
       "parent": "916440",
       "store_visible": false,
       "metadata_file": "916440/DLCs/1247711.json"
+    },
+    "1253170": {
+      "appid": "1253170",
+      "name": "AppID 1253170",
+      "image": "",
+      "parent": "1237950",
+      "store_visible": false,
+      "metadata_file": "1237950/DLCs/1253170.json",
+      "metadata_status": "parent_appinfo"
     },
     "1253350": {
       "appid": "1253350",
@@ -8058,6 +8080,14 @@
       "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1237950": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 0,
+      "steam_store": 0,
+      "parent_appinfo": 2,
       "missing_files": []
     }
   }
