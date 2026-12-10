@@ -2,8 +2,36 @@
   "_lastChecked": 1793610234,
   "_history": [
     {
+      "buildId": "26964382",
+      "branch": "public 🔥Project Cerberus Patch Notes | Season 8: New Prime Asset, New Trial, & more",
+      "timeUpdated": 1795751971,
+      "firstSeen": 1796926831,
+      "manifests": {
+        "228988": {
+          "gid": "6645201662696499616",
+          "size": 29212173,
+          "download": 22411856
+        },
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "1304931": {
+          "gid": "4574480576514425376",
+          "size": 70107440464,
+          "download": 61645271024
+        }
+      }
+    },
+    {
       "buildId": "25886771",
-      "branch": "public",
+      "branch": "public New Update | Geister Limited-Time Event, Community Event, MK-Challenges & More",
       "timeUpdated": 1791821492,
       "firstSeen": 1793610299,
       "manifests": {
