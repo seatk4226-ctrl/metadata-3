@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796927829,
-  "total_games": 65,
-  "total_dlcs": 974,
+  "updated_at": 1796981457,
+  "total_games": 66,
+  "total_dlcs": 981,
   "games": {
     "1086940": [
       "2378500",
@@ -30,6 +30,15 @@
     "1237950": [
       "1237960",
       "1253170"
+    ],
+    "1237980": [
+      "1237990",
+      "1254080",
+      "1254081",
+      "1254082",
+      "1254083",
+      "1254084",
+      "1254090"
     ],
     "1238840": [
       "1238850",
@@ -5115,6 +5124,15 @@
       "metadata_file": "1237950/DLCs/1237960.json",
       "metadata_status": "parent_appinfo"
     },
+    "1237990": {
+      "appid": "1237990",
+      "name": "AppID 1237990",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1237990.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1238850": {
       "appid": "1238850",
       "name": "Battlefield™ 1 Premium Pass",
@@ -5215,6 +5233,60 @@
       "parent": "812140",
       "store_visible": false,
       "metadata_file": "812140/DLCs/1254010.json"
+    },
+    "1254080": {
+      "appid": "1254080",
+      "name": "AppID 1254080",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1254080.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1254081": {
+      "appid": "1254081",
+      "name": "AppID 1254081",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1254081.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1254082": {
+      "appid": "1254082",
+      "name": "AppID 1254082",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1254082.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1254083": {
+      "appid": "1254083",
+      "name": "AppID 1254083",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1254083.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1254084": {
+      "appid": "1254084",
+      "name": "AppID 1254084",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1254084.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1254090": {
+      "appid": "1254090",
+      "name": "AppID 1254090",
+      "image": "",
+      "parent": "1237980",
+      "store_visible": false,
+      "metadata_file": "1237980/DLCs/1254090.json",
+      "metadata_status": "parent_appinfo"
     },
     "1259490": {
       "appid": "1259490",
@@ -9314,6 +9386,14 @@
       "full_appinfo": 29,
       "steam_store": 0,
       "parent_appinfo": 5,
+      "missing_files": []
+    },
+    "1237980": {
+      "discovered": 7,
+      "stored": 7,
+      "full_appinfo": 0,
+      "steam_store": 0,
+      "parent_appinfo": 7,
       "missing_files": []
     }
   }
