@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796981457,
-  "total_games": 66,
-  "total_dlcs": 981,
+  "updated_at": 1796996932,
+  "total_games": 67,
+  "total_dlcs": 987,
   "games": {
     "1086940": [
       "2378500",
@@ -193,6 +193,14 @@
       "4465910",
       "4891270",
       "4416210"
+    ],
+    "1501750": [
+      "2370550",
+      "2387870",
+      "2387880",
+      "2387890",
+      "2387920",
+      "3563510"
     ],
     "1643320": [
       "1661620",
@@ -6784,6 +6792,15 @@
       "metadata_file": "534380/DLCs/2370480.json",
       "metadata_status": "appinfo"
     },
+    "2370550": {
+      "appid": "2370550",
+      "name": "Lords of the Fallen - Legendary Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2370550/header.jpg",
+      "parent": "1501750",
+      "store_visible": false,
+      "metadata_file": "1501750/DLCs/2370550.json",
+      "metadata_status": "appinfo"
+    },
     "2370700": {
       "appid": "2370700",
       "name": "Dying Light 2 - Post-apo Bundle",
@@ -6849,6 +6866,42 @@
       "parent": "2195250",
       "store_visible": false,
       "metadata_file": "2195250/DLCs/2380513.json"
+    },
+    "2387870": {
+      "appid": "2387870",
+      "name": "Lords of the Fallen - Starting Boost",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2387870/header.jpg",
+      "parent": "1501750",
+      "store_visible": false,
+      "metadata_file": "1501750/DLCs/2387870.json",
+      "metadata_status": "appinfo"
+    },
+    "2387880": {
+      "appid": "2387880",
+      "name": "Lords of the Fallen - Dark Crusader Starting Class",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2387880/header.jpg",
+      "parent": "1501750",
+      "store_visible": false,
+      "metadata_file": "1501750/DLCs/2387880.json",
+      "metadata_status": "appinfo"
+    },
+    "2387890": {
+      "appid": "2387890",
+      "name": "Lords of the Fallen - Precious Metals Armour Tincts",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2387890/header.jpg",
+      "parent": "1501750",
+      "store_visible": false,
+      "metadata_file": "1501750/DLCs/2387890.json",
+      "metadata_status": "appinfo"
+    },
+    "2387920": {
+      "appid": "2387920",
+      "name": "Lords of the Fallen - Artbook",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2387920/header.jpg",
+      "parent": "1501750",
+      "store_visible": false,
+      "metadata_file": "1501750/DLCs/2387920.json",
+      "metadata_status": "appinfo"
     },
     "2400900": {
       "appid": "2400900",
@@ -8213,6 +8266,15 @@
       "store_visible": false,
       "metadata_file": "1984270/DLCs/3524400.json"
     },
+    "3563510": {
+      "appid": "3563510",
+      "name": "AppID 3563510",
+      "image": "",
+      "parent": "1501750",
+      "store_visible": false,
+      "metadata_file": "1501750/DLCs/3563510.json",
+      "metadata_status": "parent_appinfo"
+    },
     "3564540": {
       "appid": "3564540",
       "name": "TEKKEN 8 - Fahkumram",
@@ -9394,6 +9456,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 7,
+      "missing_files": []
+    },
+    "1501750": {
+      "discovered": 6,
+      "stored": 6,
+      "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
